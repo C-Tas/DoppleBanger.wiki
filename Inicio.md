@@ -1,5 +1,5 @@
-Bienvenido a wiki de DoppleBanger
-- DoppleBanger es un proyecto del grado de **Desarrollo de videojuegos** de la **Universidad Complutense de Madrid** que consiste en un videojuego de *action rpg* con vista isométrica de temática pirata consistente en visitar, superar y saquear
+- Bienvenido a wiki de DoppleBanger
+DoppleBanger es un proyecto del grado de **Desarrollo de videojuegos** de la **Universidad Complutense de Madrid** que consiste en un videojuego de *action rpg* con vista isométrica de temática pirata consistente en visitar, superar y saquear
 equipamiento y tesoros de distintos niveles visitables por el jugador siguiendo la estructura
 fundamental del género establecido. En el proceso se encontrará una variedad de enemigos que
 deben ser derrotados por el jugador para llegar al ob jetivo. Cada nivel jugable será una isla con
