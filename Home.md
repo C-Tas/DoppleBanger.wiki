@@ -13,3 +13,5 @@ La estética será colorida y suave, basada en pixelart más que en representaci
 mundo. Música animada y acorde a la ambientación.
 Producido usando C++ y bibliotecas del mismo como SDL. Narrativa original del equipo. Recursos
 propios o adquirido de lugares libres de derechos de copyright (artistas ajenos acreditados).
+
+- Herramienta de gestión de proyectos: [Pivotal](https://www.pivotaltracker.com/n/projects/2431715)
