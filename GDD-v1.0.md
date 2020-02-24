@@ -137,37 +137,7 @@ Las características varían en función de los [objetos](#items) encontrados a 
 
 - **Cadencia:** es la velocidad de ataque a distancia. Puede aumentar con [_Pistolero raudo_](#pistolero) y variar con [armas a distancia](#arma_dist).
 
-### 2.2.- Dinámicas
-
-#### 2.2.1.- Objetivo principal
-El objetivo es encontrar el tesoro que se encuentra en la última isla, para acceder a ella es necesario completar primero el mapa a través del recorrido de las islas anteriores.
-
-#### 2.2.3. Ganar
-El jugador ganará cuando cumpla el objetivo.
-
-#### <a name = "perder"></a>2.2.2. Perder
-Cuando los puntos de salud del jugador llegan a cero, se pierde todo el oro que lleves en el inventario y vuelves al [barco](#barco) (atracado en la isla actual). El dinero que hubiese guardado en el barco se mantiene, así como el resto de objetos.
-
-#### 2.2.4.- Guardar y cargar
-Para guardar partida es necesario estar en el barco, se guardará el estado actual del juego, eso incluye: la isla actual, el alijo, el inventario, habilidades equipadas, las teclas asignadas a las habilidades y objetos (atajos de teclado), misiones completadas, islas desbloqueadas y la rama de habilidades y puntos de hazaña no usados.
-
-Se podrán crear 3 partidas distintas sobre el juego, en el menú de selección de partida se preguntará cual de las tres se quiere cargar y se jugará sobre ella.
-
-#### <a name = "stash"></a>2.2.5.- Alijo
-Situado en el barco y sirve para guardar los objetos y el oro que no quiera llevar encima el jugador, de esta manera, si el jugador es derrotado no se pierde el oro del alijo.
-
-#### <a name = "inventario"></a>2.2.6.- Inventario
-Lleva una lista de los objetos que haya conseguido el jugador y el equipamento actual (pechera, calzado, guantes, arma cuerpo a cuerpo, arma a distancia, habilidades y objetos consumibles). Cada vez que el jugador adquiere un objeto se añade inmediatamente al invertario. El inventario se puede abrir en cualquier momento de la partida, así como hacer uso de sus objetos.
-
-Se podrán mover objetos del inventario al alijo cuando se esté en el barco.
-
-#### <a name = "chest"></a>2.2.7.- Cofres
- A lo largo del juego se podrán encontrar baúles que contengan [objetos](#items) útiles para el jugador. Los baúles se generan en posiciones aleatorias de la zona cuando se haya acabado con todos los enemigos. Los objetos también serán aleatorios acordes al nivel de la [isla](#isla) y de la zona.
-
-#### <a name = "map_tata"></a>2.2.8.- Mapatata
-Mapamundi accesible solo desde el barco. En un principio estará incompleto y cada isla terminada desbloquea un cacho nuevo del mapa. El último trozo del mapa muestra una isla desconocida en la que se encuentra el tesoro objetivo.
-
-#### <a name = "skills"></a>2.2.9.- Habilidades
+#### <a name = "skills"></a>2.1.3.- Habilidades
 
 Se distinguen dos tipos de habilidades:
 
@@ -199,7 +169,37 @@ Cada vez que el jugador mate a un enemigo conseguirá [puntos de hazaña](#punto
     - <a name = "pistolero"></a>**Pistolero raudo:** aumenta la [cadencia](#stats) de disparo del jugador de manera permanente.
     - **Rebote:** durante un tiempo los disparos rebotan un número limitado de veces entre los enemigos cercanos, si no hay se acaba el rebote del proyectil.
 
-#### <a name = "shop"></a>2.2.10.- Tienda
+### 2.2.- Dinámicas
+
+#### 2.2.1.- Objetivo principal
+El objetivo es encontrar el tesoro que se encuentra en la última isla, para acceder a ella es necesario completar primero el mapa a través del recorrido de las islas anteriores.
+
+#### 2.2.3. Ganar
+El jugador ganará cuando cumpla el objetivo.
+
+#### <a name = "perder"></a>2.2.2. Perder
+Cuando los puntos de salud del jugador llegan a cero, se pierde todo el oro que lleves en el inventario y vuelves al [barco](#barco) (atracado en la isla actual). El dinero que hubiese guardado en el barco se mantiene, así como el resto de objetos.
+
+#### 2.2.4.- Guardar y cargar
+Para guardar partida es necesario estar en el barco, se guardará el estado actual del juego, eso incluye: la isla actual, el alijo, el inventario, habilidades equipadas, las teclas asignadas a las habilidades y objetos (atajos de teclado), misiones completadas, islas desbloqueadas y la rama de habilidades y puntos de hazaña no usados.
+
+Se podrán crear 3 partidas distintas sobre el juego, en el menú de selección de partida se preguntará cual de las tres se quiere cargar y se jugará sobre ella.
+
+#### <a name = "stash"></a>2.2.5.- Alijo
+Situado en el barco y sirve para guardar los objetos y el oro que no quiera llevar encima el jugador, de esta manera, si el jugador es derrotado no se pierde el oro del alijo.
+
+#### <a name = "inventario"></a>2.2.6.- Inventario
+Lleva una lista de los objetos que haya conseguido el jugador y el equipamento actual (pechera, calzado, guantes, arma cuerpo a cuerpo, arma a distancia, habilidades y objetos consumibles). Cada vez que el jugador adquiere un objeto se añade inmediatamente al invertario. El inventario se puede abrir en cualquier momento de la partida, así como hacer uso de sus objetos.
+
+Se podrán mover objetos del inventario al alijo cuando se esté en el barco.
+
+#### <a name = "chest"></a>2.2.7.- Cofres
+ A lo largo del juego se podrán encontrar baúles que contengan [objetos](#items) útiles para el jugador. Los baúles se generan en posiciones aleatorias de la zona cuando se haya acabado con todos los enemigos. Los objetos también serán aleatorios acordes al nivel de la [isla](#isla) y de la zona.
+
+#### <a name = "map_tata"></a>2.2.8.- Mapatata
+Mapamundi accesible solo desde el barco. En un principio estará incompleto y cada isla terminada desbloquea un cacho nuevo del mapa. El último trozo del mapa muestra una isla desconocida en la que se encuentra el tesoro objetivo.
+
+#### <a name = "shop"></a>2.2.9.- Tienda
 Es la zona del [barco](#items) en la que se pueden comprar diversos [objetos](#items) en función de la última isla desbloqueada, de manera que los objetos se actualicen cada vez que se desbloquee una nueva isla. Además, todos los objetos del juego se pueden vender a cambio de oro.
 
 - **Oro:** el oro se consigue matando enemigos y mediante [cofres](#chest). Se usa para poder comprar [objetos](#items) en la tienda.
@@ -230,7 +230,7 @@ La última isla era distinta a las demás. A diferencia de las anteriores, que a
 
 - **El viejo:** es el que te vendió el barco y te hizo buen precio si a cambio le dejabas ver mundo en él. Cada vez que descubres una isla te habla sobre la historia de la misma y sobre algún ítem raro en cada una de ellas.
 
-- **La cartógrafa:** Aparece en la isla del boss final. Se encuentra antes de la arena del boss final, tumbada en el suelo, herida. Vino al archipiélago con la intención de encontrar la isla donde se encontraba la base del infame capitán pirata ___, para así añadir esa isla y las cercanas que no constaran en el mapa para ganar una pequeña fortuna. Fue dibujando cada isla en su libreta pero cuando llegó a está algo la atacó que la dejó hecha un cristo.
+- **La cartógrafa:** Aparece en la isla volcánica. Se encuentra antes de la zona del enemigo final, tumbada en el suelo, herida. Vino al archipiélago con la intención de encontrar la isla donde se encontraba la base del infame capitán pirata ___, para así añadir esa isla y las cercanas que no constaran en el mapa para ganar una pequeña fortuna. Fue dibujando cada isla en su libreta pero cuando llegó a está algo la atacó que la dejó hecha un cristo.
 
 - <a name = "cocinero"></a>**El cocinero:** aparece en la primera isla al principio del nivel. Trabajaba de chef en un crucero de lujo hasta que lo ascendieron a “cocinero prescindible ejecutivo” y lo dejaron en la isla. Al completar [_Gallego en problemas_](#quest_coc) se une a la tripulación.
 
@@ -241,9 +241,6 @@ La última isla era distinta a las demás. A diferencia de las anteriores, que a
 <!-- - **La pirata:** Da igual en qué isla aparezca, supongo que la cuarta. Era una pirata intrépida dispuesta a saquear la isla pero le metieron un flechazo en la rodilla y ahora necesita quedarse en un lugar seguro hasta que se recupere. Su misión va de mates a todos los arqueros para que pueda vengarse. -->
 
 #### 3.1.2.- Enemigos
-- Barra visible sólo para los bosses.
-- Los comunes no tienen habilidades especiales, solo los bosses.
-
 - <a name = "respawn"></a>**Reiniciable:** cuando un enemigo es derrotado puede volver a aparecer una vez se pase por el barco.
 
 - <a name = "enem-comun"></a> **Enemigo común:** se trata de un tipo de enemigo que puede aparecer en diversas zonas. Reiniciable.
@@ -251,12 +248,6 @@ La última isla era distinta a las demás. A diferencia de las anteriores, que a
 - <a name = "enem_power"></a> **Enemigo poderoso:** se trata de un tipo de _Enemigo común_ con más poder y mayor tamaño. Reiniciable.
 
 - <a name = "finalBoss"></a> **Enemigo final:** se trata de un tipo de enemigo único que se encuentra sólo al final de cada isla. Derrotarlo desbloquea el acceso al siguiente nivel si lo hubiere. No reiniciable.
-
-<!-- - 6 enemigos comunes
-- 3 bosses
-- Cuerpo a cuerpo
-- Distancia
-- Boss -->
 
 ### 3.1.3.- Tabla de características
 Se insertará una tabla con las características principales del personaje principal y de los enemigos.
