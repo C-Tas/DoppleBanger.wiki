@@ -56,8 +56,9 @@ El HUD en pantalla estará compuesto por los siguientes elementos:
 - **Habilidades:** indica la configuración de botones de las habilidades activas y su atajo de teclado.
 - **Obj:** indica la configuración de botones de los objetos y su atajo de teclado.
 - **Puntos de hazaña:** muestra los puntos de hazaña totales.
+- **Vida enemigo final:** barra visible cuando se luche contra un [enemigo final](#final_boss). Muestra la cantidad de vida restante del enemigo final contra el que se lucha.
 
-![HUD](https://i.imgur.com/QhU2S1D.png)
+![HUD](https://i.imgur.com/Fik07Ky.png)
 
 ### <a name = "pause_state"></a>1.4.- Menú de pausa
 Muestra el menú de pausa donde se observan los siguientes botones:
