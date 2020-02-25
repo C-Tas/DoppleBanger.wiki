@@ -231,7 +231,7 @@ La última isla era distinta a las demás. A diferencia de las anteriores, que a
 
 - **El viejo:** es el que te vendió el barco y te hizo buen precio si a cambio le dejabas ver mundo en él. Cada vez que descubres una isla te habla sobre la historia de la misma y sobre algún ítem raro en cada una de ellas.
 
-- **La cartógrafa:** Aparece en la isla volcánica. Se encuentra antes de la zona del enemigo final, tumbada en el suelo, herida. Vino al archipiélago con la intención de encontrar la isla donde se encontraba la base del infame capitán pirata ___, para así añadir esa isla y las cercanas que no constaran en el mapa para ganar una pequeña fortuna. Fue dibujando cada isla en su libreta pero cuando llegó a está algo la atacó que la dejó hecha un cristo.
+- **La cartógrafa:** Aparece en la isla volcánica. Se encuentra antes de la zona del enemigo final, tumbada en el suelo, herida. Vino al archipiélago con la intención de encontrar la isla donde se encontraba la base del infame capitán pirata Cleón, para así añadir esa isla y las cercanas que no constaran en el mapa para ganar una pequeña fortuna. Fue dibujando cada isla en su libreta pero cuando llegó a está algo la atacó que la dejó hecha un cristo.
 
 - <a name = "cocinero"></a>**El cocinero:** aparece en la primera isla al principio del nivel. Trabajaba de chef en un crucero de lujo hasta que lo ascendieron a “cocinero prescindible ejecutivo” y lo dejaron en la isla. Al completar [_Gallego en problemas_](#quest_coc) se une a la tripulación.
 
@@ -242,7 +242,8 @@ La última isla era distinta a las demás. A diferencia de las anteriores, que a
 <!-- - **La pirata:** Da igual en qué isla aparezca, supongo que la cuarta. Era una pirata intrépida dispuesta a saquear la isla pero le metieron un flechazo en la rodilla y ahora necesita quedarse en un lugar seguro hasta que se recupere. Su misión va de mates a todos los arqueros para que pueda vengarse. -->
 
 #### 3.1.2.- Enemigos
-- <a name = "respawn"></a>**Reiniciable:** cuando un enemigo es derrotado puede volver a aparecer una vez se pase por el barco.
+<a name = "respawn"></a>
+   **Reiniciable:** cuando un enemigo es derrotado puede volver a aparecer una vez se pase por el barco.
 
 - <a name = "enem-comun"></a> **Enemigo común:** se trata de un tipo de enemigo que puede aparecer en diversas zonas. Reiniciable.
 
