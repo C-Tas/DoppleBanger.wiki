@@ -4,7 +4,6 @@
 - **Modos**: Un jugador
 - **Plataformas**: PC - Teclado y ratón
 - **Lenguaje de programación**: C++
-- **Público objetivo:** a partir de doce años
 
 Desarrollado por ***CPlusPlusTas***
 ## 0.- Descripción
