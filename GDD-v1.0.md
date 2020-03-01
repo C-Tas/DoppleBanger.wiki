@@ -214,10 +214,10 @@ El viejo y la mercader parecían ya suficientes personas para navegar un barco, 
 
 Tras unos días llegaron a la isla marcada en el trozo del mapa. Ni esta ni ninguna de las islas visibles del archipiélago aparecen en ningún mapa que nadie en el barco haya visto. Esto, junto a la peculiar geografía de esta isla, le permite especular sobre su historia. El viejo no conocía de primera mano la isla caribeña, pero había leído y oído sobre ella. Se lleva siglos hablando de la leyenda de un capitán infame conocido por su tremenda riqueza, saqueos, sádica violencia y brutales carnicerías y masacres llamado Cleón, quien mató a cada cartógrafo que conociera el archipiélago donde se encontrara su base y quemó cada mapa que lo tuviera dibujado. Para cuando el pirata murió ya nadie conocía la existencia de estas islas más allá de una leyenda que describe sus costas abruptas y plagadas de acantilados, justo como estas. Dejando a la limitada tripulación a cargo de proteger el barco, la capitana desembarca sola, valiente y poseedora de un nuevo poderosa habilidad. Tras una serie de mortales desafíos, la pirata llega hasta el punto marcado solo para encontrar a una criatura enorme, y aunque vegetal temible, que se interponía entre la ella y su tesoro. Tras un breve pero intenso combate, la planta es derrotada y se descubre el tesoro. Ansiosa e impaciente abre el cofre del merecido botín, solo para encontrar otro trozo faltante del mapa incompleto que ya tenía. Aunque decepcionada, con un nuevo objetivo renueva su moral y decide ir al siguiente punto marcado. 
 
-La segunda isla, pese a pertenecer al mismo archipiélago que la isla anterior, era distinta, más lúgubre y siniestra, estremecedora e intimidante. El camarada de la capitana le había hablado de la leyenda del capitán Cleón, pero nunca contó su final. Siglos atrás, cuando la leyenda del infame pirata se estaba formando, existían ciertas personas con un profundo conocimiento sobre fuerzas que a día de hoy solo existen en canciones, cuentos y leyendas. Cleón y sus seguidores representaban tal amenaza y temor que se recurrió al contrato de un cazarrecompensas con estos poderes para remediar la situación. El problema con estas habilidades es que eran peligrosas, tanto para el enemigo como para el usuario y todo aquel en su influencia. Por este motivo se rechazaba y perseguía a sus usuarios, por lo que era una medida drástica que el estado contratara a uno. El cazarrecompensas logró encontrar la ubicación de la isla, probablemente gracias a algún marinero que todavía conocía esa zona del mar, y a partir de aquí el final de la historia depende de quién la esté contando. El más frecuente es que Magordito se alza victorioso ante el cazarrecompensas, pero este antes de ser desmembrado por el pirata invocó todas su fuerzas con el fin de maldecir toda la isla como venganza, maldiciéndose a sí mismo en el proceso, para hacerles sufrir por toda la eternidad en una isla olvidada.
+La segunda isla, pese a pertenecer al mismo archipiélago que la isla anterior, era distinta, más lúgubre y siniestra, estremecedora e intimidante. El camarada de la capitana le había hablado de la leyenda del capitán Cleón, pero nunca contó su final. Siglos atrás, cuando la leyenda del infame pirata se estaba formando, existían ciertas personas con un profundo conocimiento sobre fuerzas que a día de hoy solo existen en canciones, cuentos y leyendas. Cleón y sus seguidores representaban tal amenaza y temor que se recurrió al contrato de un cazarrecompensas con estos poderes para remediar la situación. El problema con estas habilidades es que eran peligrosas, tanto para el enemigo como para el usuario y todo aquel en su influencia. Por este motivo se rechazaba y perseguía a sus usuarios, por lo que era una medida drástica que el estado contratara a uno. El cazarrecompensas logró encontrar la ubicación de la isla, probablemente gracias a algún marinero que todavía conocía esa zona del mar, y a partir de aquí el final de la historia depende de quién la esté contando. El más frecuente es que el cazarrecompensas, llamado Magordito, antes de ser desmembrado por Cleon y sus piratas, invocó todas su fuerzas con el fin de maldecir toda la isla como venganza, maldiciéndose a sí mismo en el proceso, para hacerles sufrir por toda la eternidad en una isla olvidada.
 
 
-El desarrollo de los eventos fue similar al de la isla anterior, pero esta vez con amenazas mayores, como lobos, esqueletos vivientes, bombas y explosiones. Tras luchas de vida o muerte la capitana llegó a lo más profundo de la isla, encontrado en el corazón de la misma al poderoso cazarrecompensas que encantó las tierras y maldijo a sus habitantes antes de morir, condenándose a sí mismo en el proceso: Magordito.
+El desarrollo de los eventos fue similar al de la isla anterior, pero esta vez con amenazas mayores, como lobos, esqueletos vivientes, bombas y explosiones. Tras luchas de vida o muerte la capitana llegó a lo más profundo de la isla, encontrando en el corazón de la misma al poderoso cazarrecompensas que encantó las tierras y maldijo a sus habitantes antes de morir, condenándose a sí mismo en el proceso: Magordito.
 
 Con gran temple, destreza en armas blancas y de fuego y un poder cada vez más controlado, logró vencer al cazarrecompensas, llegando así al cofre del tesoro. En él encontró nada menos que otro fragmento del mapa, Con la diferencia de que esta vez el mapa se completaba, guiando a la pirata a la última isla del archipiélago.
 
@@ -241,28 +241,66 @@ La última isla era distinta a las demás. A diferencia de las anteriores, que a
 <!-- - **La pirata:** Da igual en qué isla aparezca, supongo que la cuarta. Era una pirata intrépida dispuesta a saquear la isla pero le metieron un flechazo en la rodilla y ahora necesita quedarse en un lugar seguro hasta que se recupere. Su misión va de mates a todos los arqueros para que pueda vengarse. -->
 
 #### 3.1.2.- Enemigos
-Cangrejo: Ataque cuerpo. Aparece en todas las zonas de la isla 1. Primer cheto de la zona 1.
-Mono Lanzacocos: Ataque a distancia. Aparece a partir de la zona 2 y aparece en el resto de zonas. Cheto de la zona 2.
-Pirata: Ataque cuerpo a cuerpo y a distancia. Aparece a partir de la zona 3 y aparece en la isla 2 desde la zona 3. 
-Kraken: Boss final de la isla 1. Aparece en la habitación del boss, accesible desde la zona 3 de la isla. Ataca cuerpo a cuerpo cuando el jugador esté cerca de su alcance, cuando esté lejos, se podrá mover para moverse al lado del jugador o lanza un ataque de tinta que si impacta ralentiza temporalmente y baja vida. Si estás a su lado: puede irse a otro lado para realizar un ataque de tinta, de tal manera que al lanzarlo vuelve a la zona más cercana al jugador o hacer un ataque de barrido.
-
-Lobos leprosos: Ataque cuerpo a cuerpo. Aparece en todas las zonas de la isla 2. Primer cheto de la zona 1
-Esqueletos: Lanza una de sus costillas en forma de boomerang, infligiendo daño en la ida y en la vuelta. Aparece en la zona 1 de la isla 2. Cheto de la zona 2.
-Pirata: Ataque cuerpo a cuerpo y a distancia. Aparece a partir de la zona 3 de la isla 1 y aparece en la isla 2 desde la zona 2.
-Calabaza: Ataca a distancia lanzando semillas de calabaza. Aparece en la zona 3.
-Magordito: Ataque a distancia. Aparece en la habitación del boss, accesible desde la zona 3 de la isla 2. Esta habitación está dividida en 5 fragmentos iguales; cada fragmento tiene en su interior un altar, que ocupa una zona circular, que sirve para que se teletransporte. En el primer teletrnsporte se invocarán enemigos en el altar en el que se haya teletransportado; si un enemigo muere dentro de la zona circular de cualquiera de los altares, será revivido la próxima vez que se teletransporte, pero si un enemigo muere fuera de las zonas circulares, será permanente.
-
-Cleon: Ataque cuerpo a cuerpo(puede ser una estocada o un barrido o los dos). Se desplaza con una velocidad infligiendo daño al impactar con el jugador en su recorrido, en el cual existe una probabilidad de que suelte un barril que explota con el tiempo, infligiendo daño dentro de un área. Solo se le ataca por la espalda.
 
 <a name = "respawn"></a>
    **Reiniciable:** cuando un enemigo es derrotado puede volver a aparecer una vez se pase por el barco.
 
-- <a name = "enem-comun"></a> **Enemigo común:** se trata de un tipo de enemigo que puede aparecer en diversas zonas. Reiniciable.
+<a name = "enem-comun"></a> **Enemigo común:** se trata de un tipo de enemigo que puede aparecer en diversas zonas e islas. Reiniciable.
 
-- <a name = "enem_power"></a> **Enemigo poderoso:** se trata de un tipo de _Enemigo común_ con más poder y mayor tamaño. Reiniciable.
+<a name = "enem_power"></a> **Enemigo poderoso:** se trata de un tipo de _Enemigo común_ con más poder y mayor tamaño. Aparece tras acabar con todos los enemigos de una zona. Reiniciable.
 
-- <a name = "finalBoss"></a> **Enemigo final:** se trata de un tipo de enemigo único que se encuentra sólo al final de cada isla. Derrotarlo desbloquea el acceso al siguiente nivel si lo hubiere. No reiniciable.
+<a name = "finalBoss"></a> **Enemigo final:** se trata de un tipo de enemigo único que se encuentra sólo al final de cada isla. Derrotarlo desbloquea el acceso al siguiente nivel si lo hubiere. No reiniciable.
 
+- <a name = "crab"></a>**Cangrejo:** animal caribeño salvaje y hostil que ataca cuerpo a cuerpo con sus pezuñas para proteger su territorio. Se trata de un [enemigo común](#enem-comun) que se convierte en [enemigo poderoso](#enem_power) de la zona 1 de la isla 1.
+<!-- Ataque cuerpo. Aparece en todas las zonas de la isla 1. Primer cheto de la zona 1. -->
+
+- <a name = "monkey"></a>**Mono Lanzacocos:** peculiar primate que utiliza los cocos como arma lanzándolos con gran potencia, deja chichones y alguna que otra hemorragia. Se trata de un [enemigo común](#enem-comun). Se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 1.
+
+ <!-- Ataque a distancia. Aparece a partir de la zona 2 y aparece en el resto de zonas. Cheto de la zona 2. -->
+
+- <a name = "pirate_enem"></a>**Pirata náufrago:** los piratas de Cleón que sobrevivieron viven por estas islas viviendo como pueden; se hicieron compañeros de las demás criaturas a excepción del Kraken. Sin embargo, cuando detectan una amenaza no se lo piensan antes de atacar con su espada o disparar con su pistola. Se trata de un [enemigo común](#enem-comun).
+
+<!-- Ataque cuerpo a cuerpo y a distancia. Aparece a partir de la zona 3 y aparece en la isla 2 desde la zona 3.  -->
+
+- <a name = "boss1"></a>**Kraken:** ser de grandes dimensiones que habita el puerto de la isla, lo que hace que sea imposible atracar allí. Es muy hostil y lo arrasa todo a su paso, ninguna criatura se atreve a estar cerca de su territorio. Si alguien se acerca demasiado, el kraken atacará cuepro a cuerpo con sus tentáculos, pero si se está lo suficientmente lejos arrojará tinta infligiendo ralentizando el movimiento e infligiendo daño al impactar. El puerto, además, está constituido por diversos huecos por los que se mueve la criatura. Se trata del [enemigo final](#finalBoss) de la isla 1.
+    
+    - **Azote:** ataca cuerpo a cuerpo con los tentáculos.
+    - **Barrido:** ataca cuerpo a cuerpo con los tentáculos infligiendo daño en un área determinada.
+    - **Splash:** ataca a distancia lanzando un chorro de tinta, la cual disminuye la velocidad de movimiento durante un tiempo y además inflige daño al jugador.
+    - **Nado rápido:** el Kraken se desplaza a uno de los puntos restantes del puerto, de manera que si está lejos del jugador, se desplazará al punto más cercano y si está cerca, se desplazará al punto más lejano, realizará _Splash_ y se moverá nuevamente al punto más cercano.
+
+ <!-- Boss final de la isla 1. Aparece en la habitación del boss, accesible desde la zona 3 de la isla. Ataca cuerpo a cuerpo cuando el jugador esté cerca de su alcance, cuando esté lejos, se podrá mover para moverse al lado del jugador o lanza un ataque de tinta que si impacta ralentiza temporalmente y baja vida. Si estás a su lado: puede irse a otro lado para realizar un ataque de tinta, de tal manera que al lanzarlo vuelve a la zona más cercana al jugador o hacer un ataque de barrido. -->
+
+- <a name = "wolves"></a>**Lobos leprosos:** moribundos y hambrientos se lanzan al cuello de la presa para desgarrar la piel con sus afilados dientes. Se trata de un [enemigo común](#enem-comun). Se convierte en [enemigo poderoso](#enem_power) de la zona 1 de la isla 2.
+ <!-- Ataque cuerpo a cuerpo. Aparece en todas las zonas de la isla 2. Primer cheto de la zona 1 -->
+
+- <a name = "bones"></a>**Esqueletos:** son los restos de las personas que han muerto en la isla, que por alguna razón han vuelto a la vida, pero solo en forma de huesos. Los esqueletos utilizan una de sus propias costillas para atacar a distancia y con magia consiguen que el proyectil vuelva hacia ellos infligiendo daño en la ida y en la vuelta (solo una vez por recorrido de ida o vuelta). Se trata de un [enemigo común](#enem-comun). Se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 2.
+
+ <!-- Lanza una de sus costillas en forma de boomerang, infligiendo daño en la ida y en la vuelta. Aparece en la zona 1 de la isla 2. Cheto de la zona 2. -->
+
+<!-- Pirata: Ataque cuerpo a cuerpo y a distancia. Aparece a partir de la zona 3 de la isla 1 y aparece en la isla 2 desde la zona 2. -->
+
+- <a name = "pumpkin"></a>**Calabaza:** uno de los efectos de la magia es que pueden existir hechizos para que las bayas sean hostiles. La calabaza es un ser que ha sido afectado por uno de estos hechizos, por lo que atacará a distancia lanzando semillas de calabaza, que aunque parezcan pequeñas pueden crear agujeros en las piedras.Se trata de un [enemigo común](#enem-comun).
+
+ <!-- Ataca a distancia lanzando semillas de calabaza. Aparece en la zona 3. -->
+
+- <a name = "boss2"></a>**Magordito:** el famoso cazarrecompensas y mago que persiguió a Cleón hasta ser afectado por su mismo hechizo, yace ahora en la _Isla fantasmal_, pues su alma se ha ligado a ésta para así atormentar a aquellos aventureros que osen poner un pie en este territorio. Vive en el punto más alto de la isla, donde se encuentra un enorme cráter alrededor del cual realiza sus rituales satánicos. Hay 5 altares colocados alrededor del foso formando un pentágono regular, centrados en pequeñas zonas circulares a los cuales se puede teletransportar. Además es un nigromante que puede revivir a aquellos humanos que hayan muerto cerca de los altares en forma de esqueletos. También es capaz de invocar rayos que infligen daño dentro de un área.  Se trata del [enemigo final](#finalBoss) de la isla 2.
+
+    - **Viaje astral:** Magordito se teletransporta en el ritual más lejado al jugador. En el primer teletransporte invoca a 10 [esqueletos](#bones) para que ataquen al jugador; tras esto, los esqueletos que hayan muerto cerca de uno de los rituales podrán ser revividos en el siguiente teletransporte de Magordito.
+    - **Kirin:** invocación de un meteorito de rayos que infligen daño al jugador si se encuentra dentro del área circundante.
+
+<!-- Ataque a distancia. Aparece en la habitación del boss, accesible desde la zona 3 de la isla 2. Esta habitación está dividida en 5 fragmentos iguales; cada fragmento tiene en su interior un altar, que ocupa una zona circular, que sirve para que se teletransporte. En el primer teletrnsporte se invocarán enemigos en el altar en el que se haya teletransportado; si un enemigo muere dentro de la zona circular de cualquiera de los altares, será revivido la próxima vez que se teletransporte, pero si un enemigo muere fuera de las zonas circulares, será permanente. -->
+
+- <a name = "boss3"></a>**Cleón:** infame pirata de las leyendas que, pese a todas las adversidades, ha conseguido vivir durante mucho mucho tiempo. Ahora es protector y dueño del archipiélago. Posee una gran destreza con las espadas y con las pistolas. Ágil y rápido puede desplazarse en línea recta en un abrir y cerrar de ojos cortando todo a su paso, será mejor moverse. Ha aprendido algunos hechizos de invocación, pero solo de objetos, sin embargo, no necesita nada más, ya que tiene la capacidad de hacer aparecer barriles explosivos que estallan pasado un tiempo. Además, cuenta con una excelente defensa, es imposible asestarle golpes frontales. Se trata del [enemigo final](#finalBoss) de la isla 3.
+
+    - **Estocada:** golpea con la espada atacando directamente con su punta e infligiendo daño al impactar, momento en el cual será vulnerable y se le podrá atacar por la espalda.
+    - **Barrido:** golpea con la espada en un área delante de él en forma de abanico, momento en el cual será vulnerable y se le podrá atacar por la espalda.
+    - **Combo:** realiza _Estocada_ seguida de _Barrido_, momento en el cual será vulnerable y se le podrá atacar por la espalda.
+    - **Bloqueo:** se defiende de manera frontal, por lo que es imposible infligirle daño si se la ataca por delante. La única forma de derrotarlo es atacándolo por la espalda.
+    - **Barril explosivo:** de forma aleatoria invoca un barril en su posición, el cual explotará al cabo de un tiempo infligiendo daño en área.
+    - **Carga de pirata:** se desplaza en línea recta hasta que se acabe el recorrido de la carga o se choque, infligiendo daño al jugador si le impacta. Tras el desplazamiento realizará _Estocada_ seguida de _Barrido_, momento en el cual será vulnerable y se le podrán asestar golpes por la espalda. Esta habilidad la realizará cuando el jugador se encuentre lejos del alcance del pirata.
+
+ <!-- Ataque cuerpo a cuerpo(puede ser una estocada o un barrido o los dos). Se desplaza con una velocidad infligiendo daño al impactar con el jugador en su recorrido, en el cual existe una probabilidad de que suelte un barril que explota con el tiempo, infligiendo daño dentro de un área. Solo se le ataca por la espalda. -->
 ### 3.1.3.- Tabla de características
 Se insertará una tabla con las características principales del personaje principal y de los enemigos.
 
@@ -270,9 +308,9 @@ Se insertará una tabla con las características principales del personaje princ
 Las instancias son los lugares accesibles por el jugador; habrá un total de 4 instancias: 3 islas y el barco. 
 
 #### <a name = "isla"></a>3.3.1- Islas
-Las islas estarán divididas por zonas. Cada zona tiene un [enemigo poderoso](#enem_power) y cada isla tiene un [enemigo final](#finalBoss) en la última zona.
+Las islas estarán divididas por zonas. Cada zona puede tener un [enemigo poderoso](#enem_power) y cada isla tiene un [enemigo final](#finalBoss) en la última zona.
 
-Las zonas serán accesibles de forma lineal, es decir, no se puede acceder a la zona 2 sin haber pasado por la 1. Al cambiar de zona se resaurarán los enemigos y los [cofres](#chest).
+Las zonas serán accesibles de forma lineal, es decir, no se puede acceder a la zona 2 sin haber pasado por la 1.
 
 Las islas estarán diseñadas por diversass temáticas:
 
@@ -301,7 +339,7 @@ Las islas estarán diseñadas por diversass temáticas:
     - Zona única con un Enemigo final.
 
 #### <a name = "barco"></a>3.3.2.- Barco
-Es la instancia de reinicio donde el jugador revive cuando [pierde](#perder) y en la que el jugador podrá hacer uso del [alijo](#stash), acceder al [mapa](#mapa) mediante la interacción con el timón y guardar partida interactuando con la puerta de la habitación, mostrando la [interfaz](#puerta) correspondiente. Además se podrán encontrar diversos [personajes](#personajes) en el barco, así como la [tienda](#shop). Cada vez que el jugador entre en el barco se restablecerá toda la [vida](#stats) y se restablecerán los enemigos [reiniciables](#respawn).
+Es la instancia de reinicio donde el jugador revive cuando [pierde](#perder) y en la que el jugador podrá hacer uso del [alijo](#stash), acceder al [mapa](#mapa) mediante la interacción con el timón y guardar partida interactuando con la puerta de la habitación, mostrando la [interfaz](#puerta) correspondiente. Además se podrán encontrar diversos [personajes](#personajes) en el barco, así como la [tienda](#shop). Cada vez que el jugador entre en el barco se restablecerá toda la [vida](#stats) y se restablecerán los enemigos [reiniciables](#respawn) y los cofres de la isla.
 
 ### <a name = "items"></a>3.4.- Objetos
 Son elementos del juego que otorgan beneficios al jugador. Todos los objetos se pueden vender a través de la [tienda](#shop).
