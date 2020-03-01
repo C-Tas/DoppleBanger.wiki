@@ -241,6 +241,19 @@ La última isla era distinta a las demás. A diferencia de las anteriores, que a
 <!-- - **La pirata:** Da igual en qué isla aparezca, supongo que la cuarta. Era una pirata intrépida dispuesta a saquear la isla pero le metieron un flechazo en la rodilla y ahora necesita quedarse en un lugar seguro hasta que se recupere. Su misión va de mates a todos los arqueros para que pueda vengarse. -->
 
 #### 3.1.2.- Enemigos
+Cangrejo: Ataque cuerpo. Aparece en todas las zonas de la isla 1. Primer cheto de la zona 1.
+Mono Lanzacocos: Ataque a distancia. Aparece a partir de la zona 2 y aparece en el resto de zonas. Cheto de la zona 2.
+Pirata: Ataque cuerpo a cuerpo y a distancia. Aparece a partir de la zona 3 y aparece en la isla 2 desde la zona 3. 
+Kraken: Boss final de la isla 1. Aparece en la habitación del boss, accesible desde la zona 3 de la isla. Ataca cuerpo a cuerpo cuando el jugador esté cerca de su alcance, cuando esté lejos, se podrá mover para moverse al lado del jugador o lanza un ataque de tinta que si impacta ralentiza temporalmente y baja vida. Si estás a su lado: puede irse a otro lado para realizar un ataque de tinta, de tal manera que al lanzarlo vuelve a la zona más cercana al jugador o hacer un ataque de barrido.
+
+Lobos leprosos: Ataque cuerpo a cuerpo. Aparece en todas las zonas de la isla 2. Primer cheto de la zona 1
+Esqueletos: Lanza una de sus costillas en forma de boomerang, infligiendo daño en la ida y en la vuelta. Aparece en la zona 1 de la isla 2. Cheto de la zona 2.
+Pirata: Ataque cuerpo a cuerpo y a distancia. Aparece a partir de la zona 3 de la isla 1 y aparece en la isla 2 desde la zona 2.
+Calabaza: Ataca a distancia lanzando semillas de calabaza. Aparece en la zona 3.
+Magordito: Ataque a distancia. Aparece en la habitación del boss, accesible desde la zona 3 de la isla 2. Esta habitación está dividida en 5 fragmentos iguales; cada fragmento tiene en su interior un altar, que ocupa una zona circular, que sirve para que se teletransporte. En el primer teletrnsporte se invocarán enemigos en el altar en el que se haya teletransportado; si un enemigo muere dentro de la zona circular de cualquiera de los altares, será revivido la próxima vez que se teletransporte, pero si un enemigo muere fuera de las zonas circulares, será permanente.
+
+Cleon: Ataque cuerpo a cuerpo(puede ser una estocada o un barrido o los dos). Se desplaza con una velocidad infligiendo daño al impactar con el jugador en su recorrido, en el cual existe una probabilidad de que suelte un barril que explota con el tiempo, infligiendo daño dentro de un área. Solo se le ataca por la espalda.
+
 <a name = "respawn"></a>
    **Reiniciable:** cuando un enemigo es derrotado puede volver a aparecer una vez se pase por el barco.
 
@@ -301,7 +314,7 @@ A continuación se muestra una tabla de los objetos con la siguiente informació
 - **Stats:** el tipo de [característica](#stats) que se ve afectada por el objeto.
 
 |Nombres|Consumible|Cómo conseguir|Stats|
-|-|-|-|-|-|-|
+|-|-|-|-|
 |[Pechera](#pechera)| No| Tienda| defensa, resitencia mágica, vida|
 |[Calzado](#calzado)| No| Tienda| defensa, resistencia mágica, velocidad de movimiento|
 |[Guantes](#guantes)| No| Tienda| defensa, resitencia mágica, critico|
