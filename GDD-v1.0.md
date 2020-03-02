@@ -224,7 +224,7 @@ Con gran temple, destreza en armas blancas y de fuego y un poder cada vez más c
 La última isla era distinta a las demás. A diferencia de las anteriores, que a parte de ser mayores en tamaño y que mostraban formas de vida naturales o aborrecibles, esta parecía desolada y hueca. No tardó mucho la pirata en explorarla, encontrando en lo más profundo al enemigo más temible y peligroso de su aventura hasta el momento: el capitán Cleón, delante suya en carne y hueso, o lo que quedaba de ellas tras la maldición del cazarrecompensas y tantos años de decadencia. El espíritu de Cleón parecía haber decidido pasar la eternidad en soledad, acompañado solo por su tesoro. No solo por defender su botín, sino también por el placer de escuchar una vez más la dulce agonía de sus enemigos, Cleón se lanza a la batalla. Una vez acabado el duelo, y el temible pirata derrotado, la capitana se alza vencedora reclamando así el infame botín de Cleón y forjando así su propia leyenda.
 
 #### <a name = "personajes"></a>3.1.1.- Personajes
-- **Protagonista:** <!--Definir.-->
+- **Chrissy:** <!--Definir.-->
 
 - **Mercader:** polizona del barco. En la ciudad el negocio no le fue bien dado el cuestionable origen de sus productos, así que pensó que piratas podrían apreciar más sus buenos precios. Se encarga de la [tienda](#shop).
 
