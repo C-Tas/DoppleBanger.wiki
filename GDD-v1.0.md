@@ -202,9 +202,8 @@ Es la zona del [barco](#items) en la que se pueden comprar diversos [objetos](#i
 
 - **Oro:** el oro se consigue matando enemigos y mediante [cofres](#chest). Se usa para poder comprar [objetos](#items) en la tienda.
 
-## 3.- Estética
-## 4.-Contenido
-### 4.1.- Historia
+## 3.-Contenido
+### 3.1.- Historia
 Este es el comienzo de una legendaria pirata que dejó su huella el mundo tras años y años de saqueos, pillajes y violencia desmedida. Era una joven muchacha cuando encontró su primer tesoro, el comienzo de todo. Además de recibir un gran botín de armas y oro, encontró un mapa que la llevaría hasta su primera gran aventura, pero lo más importante que consiguió es un anillo misterioso. Sin saber para qué servía, lo probó pensando en él como no más que una baratija, sin embargo, empezó a oír voces en su cabeza, incomprensibles, y al cabo de unos segundos apareció una sombra, un figura, que copiaba su forma; un döppleganger. Asustada tras lo sucedido, se lo quitó del dedo, pero motivada por la misteriosa naturaleza del espectro decidió volver a ponérselo. Empezó a descubrir los poderes de su doble, y conforme lo hacía surgían en su mente pensamientos de grandeza y poder, tal vez no desencaminados. Así pues, gracias al oro del botín, decidió comprarse un barco para ir en busca del tesoro marcado en el mapa, aunque incompleto. Al vendedor del barco, un viejo erudito y curtido en mil batallas, le llama la atención la joven pirata y la convence para que lo deje viajar con ella; al fin y al cabo podría resultar útil que un experto en barcos forme parte de la tripulación. Éste también sugiere la busca de algún que otro camarada con el objetivo de lograr sus fines.
 
 Tras unos días de búsqueda, encontró por las calles de la ciudad a una vendedora ambulante que llama su atención. Pese a no tener mucho éxito en sus ventas por la zona debido al "cuestionable" origen de su mercancía, parecía una persona capaz y ruda que podría servir en su aventura. Unas cervezas más tarde, y debido a que la mayor parte de su clientela son piratas y en alta mar puede que sus servicios fueran más agradecidos, acepta a unirse a la tripulación, pero deja clara una cosa: a pesar de tener una capitana, ella también tendría que pagar por sus productos porque "los negocios son negocios".
@@ -222,7 +221,7 @@ Con gran temple, destreza en armas blancas y de fuego y un poder cada vez más c
 
 La última isla era distinta a las demás. A diferencia de las anteriores, que a parte de ser mayores en tamaño y que mostraban formas de vida naturales o aborrecibles, esta parecía desolada y hueca. No tardó mucho la pirata en explorarla, encontrando en lo más profundo al enemigo más temible y peligroso de su aventura hasta el momento: el capitán Cleón, delante suya en carne y hueso, o lo que quedaba de ellas tras la maldición del cazarrecompensas y tantos años de decadencia. El espíritu de Cleón parecía haber decidido pasar la eternidad en soledad, acompañado solo por su tesoro. No solo por defender su botín, sino también por el placer de escuchar una vez más la dulce agonía de sus enemigos, Cleón se lanza a la batalla. Una vez acabado el duelo, y el temible pirata derrotado, la capitana se alza vencedora reclamando así el infame botín de Cleón y forjando así su propia leyenda.
 
-### <a name = "personajes"></a>4.2.- Personajes
+### <a name = "personajes"></a>3.2.- Personajes
 - **Chrissy:** <!--Definir.-->
 
 - **Mercader:** polizona del barco. En la ciudad el negocio no le fue bien dado el cuestionable origen de sus productos, así que pensó que piratas podrían apreciar más sus buenos precios. Se encarga de la [tienda](#shop).
@@ -239,74 +238,14 @@ La última isla era distinta a las demás. A diferencia de las anteriores, que a
 
 <!-- - **La pirata:** Da igual en qué isla aparezca, supongo que la cuarta. Era una pirata intrépida dispuesta a saquear la isla pero le metieron un flechazo en la rodilla y ahora necesita quedarse en un lugar seguro hasta que se recupere. Su misión va de mates a todos los arqueros para que pueda vengarse. -->
 
-### 4.3.- Enemigos
-
-<a name = "respawn"></a>
-   **Reiniciable:** cuando un enemigo es derrotado puede volver a aparecer una vez se pase por el barco.
-
-<a name = "enem-comun"></a> **Enemigo común:** se trata de un tipo de enemigo que puede aparecer en diversas zonas e islas. Reiniciable.
-
-<a name = "enem_power"></a> **Enemigo poderoso:** se trata de un tipo de _Enemigo común_ con más poder y mayor tamaño. Aparece tras acabar con todos los enemigos de una zona. Reiniciable.
-
-<a name = "finalBoss"></a> **Enemigo final:** se trata de un tipo de enemigo único que se encuentra sólo al final de cada isla. Derrotarlo desbloquea el acceso al siguiente nivel si lo hubiere. No reiniciable.
-
-- <a name = "crab"></a>**Cangrejo:** animal caribeño salvaje y hostil que ataca cuerpo a cuerpo con sus pezuñas para proteger su territorio. Se trata de un [enemigo común](#enem-comun) que se convierte en [enemigo poderoso](#enem_power) de la zona 1 de la isla 1.
-<!-- Ataque cuerpo. Aparece en todas las zonas de la isla 1. Primer cheto de la zona 1. -->
-
-- <a name = "monkey"></a>**Mono Lanzacocos:** peculiar primate que utiliza los cocos como arma lanzándolos con gran potencia, deja chichones y alguna que otra hemorragia. Se trata de un [enemigo común](#enem-comun). Se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 1.
-
- <!-- Ataque a distancia. Aparece a partir de la zona 2 y aparece en el resto de zonas. Cheto de la zona 2. -->
-
-- <a name = "pirate_enem"></a>**Pirata náufrago:** los piratas de Cleón que sobrevivieron viven por estas islas viviendo como pueden; se hicieron compañeros de las demás criaturas a excepción del Kraken. Sin embargo, cuando detectan una amenaza no se lo piensan antes de atacar con su espada o disparar con su pistola. Se trata de un [enemigo común](#enem-comun).
-
-<!-- Ataque cuerpo a cuerpo y a distancia. Aparece a partir de la zona 3 y aparece en la isla 2 desde la zona 3.  -->
-
-- <a name = "boss1"></a>**Kraken:** ser de grandes dimensiones que habita el puerto de la isla, lo que hace que sea imposible atracar allí. Es muy hostil y lo arrasa todo a su paso, ninguna criatura se atreve a estar cerca de su territorio. Si alguien se acerca demasiado, el kraken atacará cuepro a cuerpo con sus tentáculos, pero si se está lo suficientmente lejos arrojará tinta infligiendo ralentizando el movimiento e infligiendo daño al impactar. El puerto, además, está constituido por diversos huecos por los que se mueve la criatura. Se trata del [enemigo final](#finalBoss) de la isla 1.
-    
-    - **Azote:** ataca cuerpo a cuerpo con los tentáculos.
-    - **Barrido:** ataca cuerpo a cuerpo con los tentáculos infligiendo daño en un área determinada.
-    - **Splash:** ataca a distancia lanzando un chorro de tinta, la cual disminuye la velocidad de movimiento durante un tiempo y además inflige daño al jugador.
-    - **Nado rápido:** el Kraken se desplaza a uno de los puntos restantes del puerto, de manera que si está lejos del jugador, se desplazará al punto más cercano y si está cerca, se desplazará al punto más lejano, realizará _Splash_ y se moverá nuevamente al punto más cercano.
-
- <!-- Boss final de la isla 1. Aparece en la habitación del boss, accesible desde la zona 3 de la isla. Ataca cuerpo a cuerpo cuando el jugador esté cerca de su alcance, cuando esté lejos, se podrá mover para moverse al lado del jugador o lanza un ataque de tinta que si impacta ralentiza temporalmente y baja vida. Si estás a su lado: puede irse a otro lado para realizar un ataque de tinta, de tal manera que al lanzarlo vuelve a la zona más cercana al jugador o hacer un ataque de barrido. -->
-
-- <a name = "wolves"></a>**Lobos leprosos:** moribundos y hambrientos se lanzan al cuello de la presa para desgarrar la piel con sus afilados dientes. Se trata de un [enemigo común](#enem-comun). Se convierte en [enemigo poderoso](#enem_power) de la zona 1 de la isla 2.
- <!-- Ataque cuerpo a cuerpo. Aparece en todas las zonas de la isla 2. Primer cheto de la zona 1 -->
-
-- <a name = "bones"></a>**Esqueletos:** son los restos de las personas que han muerto en la isla, que por alguna razón han vuelto a la vida, pero solo en forma de huesos. Los esqueletos utilizan una de sus propias costillas para atacar a distancia y con magia consiguen que el proyectil vuelva hacia ellos infligiendo daño en la ida y en la vuelta (solo una vez por recorrido de ida o vuelta). Se trata de un [enemigo común](#enem-comun). Se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 2.
-
- <!-- Lanza una de sus costillas en forma de boomerang, infligiendo daño en la ida y en la vuelta. Aparece en la zona 1 de la isla 2. Cheto de la zona 2. -->
-
-<!-- Pirata: Ataque cuerpo a cuerpo y a distancia. Aparece a partir de la zona 3 de la isla 1 y aparece en la isla 2 desde la zona 2. -->
-
-- <a name = "pumpkin"></a>**Calabaza:** uno de los efectos de la magia es que pueden existir hechizos para que las bayas sean hostiles. La calabaza es un ser que ha sido afectado por uno de estos hechizos, por lo que atacará a distancia lanzando semillas de calabaza, que aunque parezcan pequeñas pueden crear agujeros en las piedras.Se trata de un [enemigo común](#enem-comun).
-
- <!-- Ataca a distancia lanzando semillas de calabaza. Aparece en la zona 3. -->
-
-- <a name = "boss2"></a>**Magordito:** el famoso cazarrecompensas y mago que persiguió a Cleón hasta ser afectado por su mismo hechizo, yace ahora en la _Isla fantasmal_, pues su alma se ha ligado a ésta para así atormentar a aquellos aventureros que osen poner un pie en este territorio. Vive en el punto más alto de la isla, donde se encuentra un enorme cráter alrededor del cual realiza sus rituales satánicos. Hay 5 altares colocados alrededor del foso formando un pentágono regular, centrados en pequeñas zonas circulares a los cuales se puede teletransportar. Además es un nigromante que puede revivir a aquellos humanos que hayan muerto cerca de los altares en forma de esqueletos. También es capaz de invocar rayos que infligen daño dentro de un área.  Se trata del [enemigo final](#finalBoss) de la isla 2.
-
-    - **Viaje astral:** Magordito se teletransporta en el ritual más lejado al jugador. En el primer teletransporte invoca a 10 [esqueletos](#bones) para que ataquen al jugador; tras esto, los esqueletos que hayan muerto cerca de uno de los rituales podrán ser revividos en el siguiente teletransporte de Magordito.
-    - **Kirin:** invocación de un meteorito de rayos que infligen daño al jugador si se encuentra dentro del área circundante.
-
-<!-- Ataque a distancia. Aparece en la habitación del boss, accesible desde la zona 3 de la isla 2. Esta habitación está dividida en 5 fragmentos iguales; cada fragmento tiene en su interior un altar, que ocupa una zona circular, que sirve para que se teletransporte. En el primer teletrnsporte se invocarán enemigos en el altar en el que se haya teletransportado; si un enemigo muere dentro de la zona circular de cualquiera de los altares, será revivido la próxima vez que se teletransporte, pero si un enemigo muere fuera de las zonas circulares, será permanente. -->
-
-- <a name = "boss3"></a>**Cleón:** infame pirata de las leyendas que, pese a todas las adversidades, ha conseguido vivir durante mucho mucho tiempo. Ahora es protector y dueño del archipiélago. Posee una gran destreza con las espadas y con las pistolas. Ágil y rápido puede desplazarse en línea recta en un abrir y cerrar de ojos cortando todo a su paso, será mejor moverse. Ha aprendido algunos hechizos de invocación, pero solo de objetos, sin embargo, no necesita nada más, ya que tiene la capacidad de hacer aparecer barriles explosivos que estallan pasado un tiempo. Además, cuenta con una excelente defensa, es imposible asestarle golpes frontales. Se trata del [enemigo final](#finalBoss) de la isla 3.
-
-    - **Estocada:** golpea con la espada atacando directamente con su punta e infligiendo daño al impactar, momento en el cual será vulnerable y se le podrá atacar por la espalda.
-    - **Barrido:** golpea con la espada en un área delante de él en forma de abanico, momento en el cual será vulnerable y se le podrá atacar por la espalda.
-    - **Combo:** realiza _Estocada_ seguida de _Barrido_, momento en el cual será vulnerable y se le podrá atacar por la espalda.
-    - **Bloqueo:** se defiende de manera frontal, por lo que es imposible infligirle daño si se la ataca por delante. La única forma de derrotarlo es atacándolo por la espalda.
-    - **Barril explosivo:** de forma aleatoria invoca un barril en su posición, el cual explotará al cabo de un tiempo infligiendo daño en área.
-    - **Carga de pirata:** se desplaza en línea recta hasta que se acabe el recorrido de la carga o se choque, infligiendo daño al jugador si le impacta. Tras el desplazamiento realizará _Estocada_ seguida de _Barrido_, momento en el cual será vulnerable y se le podrán asestar golpes por la espalda. Esta habilidad la realizará cuando el jugador se encuentre lejos del alcance del pirata.
-
- <!-- Ataque cuerpo a cuerpo(puede ser una estocada o un barrido o los dos). Se desplaza con una velocidad infligiendo daño al impactar con el jugador en su recorrido, en el cual existe una probabilidad de que suelte un barril que explota con el tiempo, infligiendo daño dentro de un área. Solo se le ataca por la espalda. -->
-### 4.4.- Tabla de características
+### 3.3.- Enemigos
+### 3.4.- Tabla de características
 Se insertará una tabla con las características principales del personaje principal y de los enemigos.
 
-### 4.5.- Instancias
+### 3.5.- Instancias
 Las instancias son los lugares accesibles por el jugador; habrá un total de 4 instancias: 3 islas y el barco. 
 
-#### <a name = "isla"></a>4.5.1- Islas
+#### <a name = "isla"></a>3.5.1- Islas
 Las islas estarán divididas por zonas. Cada zona puede tener un [enemigo poderoso](#enem_power) y cada isla tiene un [enemigo final](#finalBoss) en la última zona.
 
 Las zonas serán accesibles de forma lineal, es decir, no se puede acceder a la zona 2 sin haber pasado por la 1.
@@ -337,10 +276,10 @@ Las islas estarán diseñadas por diversass temáticas:
 - **3ª isla (Temática volcánica):** 
     - Zona única con un Enemigo final.
 
-#### <a name = "barco"></a>4.5.2.- Barco
+#### <a name = "barco"></a>3.5.2.- Barco
 Es la instancia de reinicio donde el jugador revive cuando [pierde](#perder) y en la que el jugador podrá hacer uso del [alijo](#stash), acceder al [mapa](#mapa) mediante la interacción con el timón y guardar partida interactuando con la puerta de la habitación, mostrando la [interfaz](#puerta) correspondiente. Además se podrán encontrar diversos [personajes](#personajes) en el barco, así como la [tienda](#shop). Cada vez que el jugador entre en el barco se restablecerá toda la [vida](#stats) y se restablecerán los enemigos [reiniciables](#respawn) y los cofres de la isla.
 
-### <a name = "items"></a>4.6.- Objetos
+### <a name = "items"></a>3.6.- Objetos
 Son elementos del juego que otorgan beneficios al jugador. Todos los objetos se pueden vender a través de la [tienda](#shop).
 
 Existen 3 tipos de objetos: [armaduras](#armaduras), [armas](#armas) y [pociones](#pociones). Dentro de cada tipo existen varios objetos que otorgan cualidades distintas.
@@ -366,7 +305,7 @@ A continuación se muestra una tabla de los objetos con la siguiente informació
 |[Pociones de defensa](#poc_defensa)| Sí| Cofres y Tienda | defensa, resitencia mágica|
 |[Pociones de crítico](#poc_critico)| Sí| Cofres y Tienda | crítico|
 
-#### <a name = "armaduras"></a>4.6.1.- Armaduras
+#### <a name = "armaduras"></a>3.6.1.- Armaduras
 Es el tipo de objeto que aumenta [defensa](#stats) y [resistencia mágica](#stats).
 - <a name = "pechera"></a>**Pechera:** equipamento de armadura que aumenta la [vida](#stats).
 
@@ -375,7 +314,7 @@ Es el tipo de objeto que aumenta [defensa](#stats) y [resistencia mágica](#stat
 - <a name = "calzado"></a>**Calzado:** equipamento de armadura que aumenta la [velocidad de movimiento](#stats).
 
 Ver [Tabla de objetos](#items) para más información.
-#### <a name = "armas"></a>4.6.2.- Armas
+#### <a name = "armas"></a>3.6.2.- Armas
 Es el tipo de objeto que aumenta el [daño](#stats).
 - <a name = "arma_melee"></a>**Cuerpo a cuerpo:** permiten al jugador atacar con un alcance corto. Aumentan el [crítico](#stats).
 
@@ -391,7 +330,7 @@ Es el tipo de objeto que aumenta el [daño](#stats).
 
 Ver [Tabla de objetos](#items) para más información
 
-#### <a name = "pociones"></a>4.6.3.- Pociones
+#### <a name = "pociones"></a>3.6.3.- Pociones
 Todas las pociones aplican efectos temporales.
 - <a name = "poc_vida"></a>**Poción de vida:** medicina de hierbas divinas que curan las heridas regenerando una cantidad de la [vida](#stats).
 
@@ -407,14 +346,14 @@ Todas las pociones aplican efectos temporales.
 
 Ver [Tabla de objetos](#items) para más información.
 
-### 4.7.- Misiones
+### 3.7.- Misiones
 - **Principales:** Son obligatorias y necesarias para completar el juego.
     
 - <a name = "quest_2"></a>**Secundarias:** Son opcionales, no son necesarias para completar el juego.
     - <a name = "quest_coc"></a>**Gallego en problemas:** es la misión que desbloquea al [cocinero](#cocinero). El cocinero le pedirá al jugador que consiga los ingredientes para hacerle un cocido gallego. Para ello, el jugador deberá matar un número determinado de enemigos de un tipo en concreto (Definir). Tras ello, el cocinero se unirá a la tripulación, además de conseguir [puntos de hazaña](#puntos_h) y oro.
     - <a name = "quest_morty"></a>**Papeles siniestros:** es la misión relacionada con [Morty, el fantasma](#ghost). El expirata Morty tiene miedo de las demás criaturas de la isla, a pesar de ser un fantasma, por lo que le pide al jugador que despeje la zona 2 de la [isla fantasmal](#fantasmal) llena de enemigos para poder atravesarla y así conseguir su tan asiado papelde liar, no agaunta el mono. Tras completarla, el juagdor recibirá [puntos de hazaña](#puntos_h) y oro.
    
-## 5.Referencias
+## 4.Referencias
 
     Diablo Saga
     Children of Morta
@@ -422,4 +361,4 @@ Ver [Tabla de objetos](#items) para más información.
     Path of Exile
     The Witcher 3
 
-## 6.Bibliografía
+## 5.Bibliografía
