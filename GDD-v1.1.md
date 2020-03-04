@@ -16,26 +16,30 @@ Desarrollado con C++ y bibliotecas del mismo como SDL. Narrativa original del eq
 
 ### 0.1.- Versiones del documento
 - Versión 1.0 22/02/2020
+- Versión 1.1 01/03/2020
 
 ## 1.- Menús e interfaz
 ### 1.1.- Menú de inicio
 El menú de inicio del juego consistirá en una pantalla donde se observarán los siguientes botones:
 
 - **Nueva partida:** para empezar a jugar desde cero. Para guardar partida habrá que hacerlo en el [barco](#barco).
-- **Cargar partida:** muestra la **pantalla de selección de partida** para cargar una partida creada. En caso de no existir partidas guardadas el botón estará deshabilitado.
-- **Controles:** muestra la **pantalla de controles**.
-- **Créditos:** muestra la **pantalla de créditos**.
+- **Cargar partida:** mostrara la **pantalla de selección de partida** para cargar una partida creada. En caso de no existir partidas guardadas el botón estará deshabilitado.
+- **Controles:** mostrará la **pantalla de controles**.
+- **Créditos:** mostrará la **pantalla de créditos**.
 - **Audio:** para activar o desactivar el audio.(Estará representado con un icono).
 
 #### 1.1.1.- Pantalla de selección de partida
-En caso de existir al menos una partida guardada, se mostrará lo siguiente: 3 botones que contienen información de la partida guardada en caso de la hubiera, si no es así, entonces se mostrarán botones que incluyan lo siguiente: _"Nueva Partida"_. Una vez se seleccione uno de los botones se cambiará la interfaz para mostrar el contenido del juego.
+En caso de existir al menos una partida guardada, se mostrará lo siguiente: 
 
-Hay un botón para volver al menú principal además de un fondo (gráfico y musical) coherente a la temática del juego.
+     3 botones que contienen información de la partida guardada en caso de la hubiera. 
+     Si no hay partida guardada, entonces el botón estará deshabilitado.
+     Una vez se seleccione uno de los botones se cambiará la interfaz para mostrar el contenido del juego.
+
+Habrá un botón para volver al menú principal además de un fondo (gráfico y musical) coherente a la temática del juego.
 
 ####  1.1.1.- Pantalla de controles
-Muestra una imagen con los controles.
-
-Hay un botón para volver al menú anterior(puede ser el menú principal o el menú de pausa) además de un fondo (gráfico y musical) coherente a la temática del juego.
+Mostrará una imagen con los controles.
+Habrá un botón para volver al menú anterior(puede ser el menú principal o el menú de pausa) además de un fondo (gráfico y musical) coherente a la temática del juego.
 
 #### 1.1.2.- Pantalla de créditos
 Muestra una lista de los nombres de los desarrolladores.
