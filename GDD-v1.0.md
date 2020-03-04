@@ -6,13 +6,11 @@
 - **Lenguaje de programación**: C++
 
 Desarrollado por ***CPlusPlusTas***
-## 0.- Descripción
+## Descripción
 
 *Action RPG* con vista isométrica de temática pirata consistente en visitar, superar y saquear equipamiento y tesoros de distintos niveles visitables por el jugador siguiendo la estructura fundamental del género establecido. En el proceso se encontrará una variedad de enemigos que deben ser derrotados por el jugador para llegar al ob jetivo. Cada nivel jugable será una isla con una dificultad progresiva de manera que cada zona dentro de la misma sea más difícil que la anterior. La dificultad de las islas también aumenta de manera progresiva.
 
-El juego se centrará especialmente en la jugabilidad, teniendo una historia ligera que sirva de contexto para dar lugar a la aventura. Se conservan muchos aspectos típicos del género como el concepto del inventario limitado, los objetos utilizables y la personalización del equipamiento.
-
-La estética será colorida y suave, basada en pixelart más que en representaciones realistas del mundo. Música animada y acorde a la ambientación.
+El juego se centrará especialmente en la acción y en la destreza y habilidad del jugador para superar las adversidades, teniendo una historia ligera que sirva de contexto para dar lugar a la aventura. Se conservan muchos aspectos típicos del género como el concepto del inventario limitado, los objetos utilizables y la personalización del equipamiento.
 
 Producido usando C++ y bibliotecas del mismo como SDL. Narrativa original del equipo. Recursos propios o adquirido de lugares libres de derechos de copyright (artistas ajenos acreditados).
 
@@ -204,8 +202,9 @@ Es la zona del [barco](#items) en la que se pueden comprar diversos [objetos](#i
 
 - **Oro:** el oro se consigue matando enemigos y mediante [cofres](#chest). Se usa para poder comprar [objetos](#items) en la tienda.
 
-## 3.-Contenido
-### 3.1.- Historia
+## 3.- Estética
+## 4.-Contenido
+### 4.1.- Historia
 Este es el comienzo de una legendaria pirata que dejó su huella el mundo tras años y años de saqueos, pillajes y violencia desmedida. Era una joven muchacha cuando encontró su primer tesoro, el comienzo de todo. Además de recibir un gran botín de armas y oro, encontró un mapa que la llevaría hasta su primera gran aventura, pero lo más importante que consiguió es un anillo misterioso. Sin saber para qué servía, lo probó pensando en él como no más que una baratija, sin embargo, empezó a oír voces en su cabeza, incomprensibles, y al cabo de unos segundos apareció una sombra, un figura, que copiaba su forma; un döppleganger. Asustada tras lo sucedido, se lo quitó del dedo, pero motivada por la misteriosa naturaleza del espectro decidió volver a ponérselo. Empezó a descubrir los poderes de su doble, y conforme lo hacía surgían en su mente pensamientos de grandeza y poder, tal vez no desencaminados. Así pues, gracias al oro del botín, decidió comprarse un barco para ir en busca del tesoro marcado en el mapa, aunque incompleto. Al vendedor del barco, un viejo erudito y curtido en mil batallas, le llama la atención la joven pirata y la convence para que lo deje viajar con ella; al fin y al cabo podría resultar útil que un experto en barcos forme parte de la tripulación. Éste también sugiere la busca de algún que otro camarada con el objetivo de lograr sus fines.
 
 Tras unos días de búsqueda, encontró por las calles de la ciudad a una vendedora ambulante que llama su atención. Pese a no tener mucho éxito en sus ventas por la zona debido al "cuestionable" origen de su mercancía, parecía una persona capaz y ruda que podría servir en su aventura. Unas cervezas más tarde, y debido a que la mayor parte de su clientela son piratas y en alta mar puede que sus servicios fueran más agradecidos, acepta a unirse a la tripulación, pero deja clara una cosa: a pesar de tener una capitana, ella también tendría que pagar por sus productos porque "los negocios son negocios".
@@ -223,7 +222,7 @@ Con gran temple, destreza en armas blancas y de fuego y un poder cada vez más c
 
 La última isla era distinta a las demás. A diferencia de las anteriores, que a parte de ser mayores en tamaño y que mostraban formas de vida naturales o aborrecibles, esta parecía desolada y hueca. No tardó mucho la pirata en explorarla, encontrando en lo más profundo al enemigo más temible y peligroso de su aventura hasta el momento: el capitán Cleón, delante suya en carne y hueso, o lo que quedaba de ellas tras la maldición del cazarrecompensas y tantos años de decadencia. El espíritu de Cleón parecía haber decidido pasar la eternidad en soledad, acompañado solo por su tesoro. No solo por defender su botín, sino también por el placer de escuchar una vez más la dulce agonía de sus enemigos, Cleón se lanza a la batalla. Una vez acabado el duelo, y el temible pirata derrotado, la capitana se alza vencedora reclamando así el infame botín de Cleón y forjando así su propia leyenda.
 
-#### <a name = "personajes"></a>3.1.1.- Personajes
+### <a name = "personajes"></a>4.2.- Personajes
 - **Chrissy:** <!--Definir.-->
 
 - **Mercader:** polizona del barco. En la ciudad el negocio no le fue bien dado el cuestionable origen de sus productos, así que pensó que piratas podrían apreciar más sus buenos precios. Se encarga de la [tienda](#shop).
@@ -240,7 +239,7 @@ La última isla era distinta a las demás. A diferencia de las anteriores, que a
 
 <!-- - **La pirata:** Da igual en qué isla aparezca, supongo que la cuarta. Era una pirata intrépida dispuesta a saquear la isla pero le metieron un flechazo en la rodilla y ahora necesita quedarse en un lugar seguro hasta que se recupere. Su misión va de mates a todos los arqueros para que pueda vengarse. -->
 
-#### 3.1.2.- Enemigos
+### 4.3.- Enemigos
 
 <a name = "respawn"></a>
    **Reiniciable:** cuando un enemigo es derrotado puede volver a aparecer una vez se pase por el barco.
@@ -301,13 +300,13 @@ La última isla era distinta a las demás. A diferencia de las anteriores, que a
     - **Carga de pirata:** se desplaza en línea recta hasta que se acabe el recorrido de la carga o se choque, infligiendo daño al jugador si le impacta. Tras el desplazamiento realizará _Estocada_ seguida de _Barrido_, momento en el cual será vulnerable y se le podrán asestar golpes por la espalda. Esta habilidad la realizará cuando el jugador se encuentre lejos del alcance del pirata.
 
  <!-- Ataque cuerpo a cuerpo(puede ser una estocada o un barrido o los dos). Se desplaza con una velocidad infligiendo daño al impactar con el jugador en su recorrido, en el cual existe una probabilidad de que suelte un barril que explota con el tiempo, infligiendo daño dentro de un área. Solo se le ataca por la espalda. -->
-### 3.1.3.- Tabla de características
+### 4.4.- Tabla de características
 Se insertará una tabla con las características principales del personaje principal y de los enemigos.
 
-### 3.3.- Instancias
+### 4.5.- Instancias
 Las instancias son los lugares accesibles por el jugador; habrá un total de 4 instancias: 3 islas y el barco. 
 
-#### <a name = "isla"></a>3.3.1- Islas
+#### <a name = "isla"></a>4.5.1- Islas
 Las islas estarán divididas por zonas. Cada zona puede tener un [enemigo poderoso](#enem_power) y cada isla tiene un [enemigo final](#finalBoss) en la última zona.
 
 Las zonas serán accesibles de forma lineal, es decir, no se puede acceder a la zona 2 sin haber pasado por la 1.
@@ -338,10 +337,10 @@ Las islas estarán diseñadas por diversass temáticas:
 - **3ª isla (Temática volcánica):** 
     - Zona única con un Enemigo final.
 
-#### <a name = "barco"></a>3.3.2.- Barco
+#### <a name = "barco"></a>4.5.2.- Barco
 Es la instancia de reinicio donde el jugador revive cuando [pierde](#perder) y en la que el jugador podrá hacer uso del [alijo](#stash), acceder al [mapa](#mapa) mediante la interacción con el timón y guardar partida interactuando con la puerta de la habitación, mostrando la [interfaz](#puerta) correspondiente. Además se podrán encontrar diversos [personajes](#personajes) en el barco, así como la [tienda](#shop). Cada vez que el jugador entre en el barco se restablecerá toda la [vida](#stats) y se restablecerán los enemigos [reiniciables](#respawn) y los cofres de la isla.
 
-### <a name = "items"></a>3.4.- Objetos
+### <a name = "items"></a>4.6.- Objetos
 Son elementos del juego que otorgan beneficios al jugador. Todos los objetos se pueden vender a través de la [tienda](#shop).
 
 Existen 3 tipos de objetos: [armaduras](#armaduras), [armas](#armas) y [pociones](#pociones). Dentro de cada tipo existen varios objetos que otorgan cualidades distintas.
@@ -367,7 +366,7 @@ A continuación se muestra una tabla de los objetos con la siguiente informació
 |[Pociones de defensa](#poc_defensa)| Sí| Cofres y Tienda | defensa, resitencia mágica|
 |[Pociones de crítico](#poc_critico)| Sí| Cofres y Tienda | crítico|
 
-#### <a name = "armaduras"></a>3.4.1.- Armaduras
+#### <a name = "armaduras"></a>4.6.1.- Armaduras
 Es el tipo de objeto que aumenta [defensa](#stats) y [resistencia mágica](#stats).
 - <a name = "pechera"></a>**Pechera:** equipamento de armadura que aumenta la [vida](#stats).
 
@@ -376,7 +375,7 @@ Es el tipo de objeto que aumenta [defensa](#stats) y [resistencia mágica](#stat
 - <a name = "calzado"></a>**Calzado:** equipamento de armadura que aumenta la [velocidad de movimiento](#stats).
 
 Ver [Tabla de objetos](#items) para más información.
-#### <a name = "armas"></a>3.4.2.- Armas
+#### <a name = "armas"></a>4.6.2.- Armas
 Es el tipo de objeto que aumenta el [daño](#stats).
 - <a name = "arma_melee"></a>**Cuerpo a cuerpo:** permiten al jugador atacar con un alcance corto. Aumentan el [crítico](#stats).
 
@@ -392,7 +391,7 @@ Es el tipo de objeto que aumenta el [daño](#stats).
 
 Ver [Tabla de objetos](#items) para más información
 
-#### <a name = "pociones"></a>3.4.3.- Pociones
+#### <a name = "pociones"></a>4.6.3.- Pociones
 Todas las pociones aplican efectos temporales.
 - <a name = "poc_vida"></a>**Poción de vida:** medicina de hierbas divinas que curan las heridas regenerando una cantidad de la [vida](#stats).
 
@@ -408,14 +407,14 @@ Todas las pociones aplican efectos temporales.
 
 Ver [Tabla de objetos](#items) para más información.
 
-### 3.5.- Misiones
+### 4.7.- Misiones
 - **Principales:** Son obligatorias y necesarias para completar el juego.
     
 - <a name = "quest_2"></a>**Secundarias:** Son opcionales, no son necesarias para completar el juego.
     - <a name = "quest_coc"></a>**Gallego en problemas:** es la misión que desbloquea al [cocinero](#cocinero). El cocinero le pedirá al jugador que consiga los ingredientes para hacerle un cocido gallego. Para ello, el jugador deberá matar un número determinado de enemigos de un tipo en concreto (Definir). Tras ello, el cocinero se unirá a la tripulación, además de conseguir [puntos de hazaña](#puntos_h) y oro.
     - <a name = "quest_morty"></a>**Papeles siniestros:** es la misión relacionada con [Morty, el fantasma](#ghost). El expirata Morty tiene miedo de las demás criaturas de la isla, a pesar de ser un fantasma, por lo que le pide al jugador que despeje la zona 2 de la [isla fantasmal](#fantasmal) llena de enemigos para poder atravesarla y así conseguir su tan asiado papelde liar, no agaunta el mono. Tras completarla, el juagdor recibirá [puntos de hazaña](#puntos_h) y oro.
    
-## 4.Referencias
+## 5.Referencias
 
     Diablo Saga
     Children of Morta
@@ -423,4 +422,4 @@ Ver [Tabla de objetos](#items) para más información.
     Path of Exile
     The Witcher 3
 
-## 5.Bibliografía
+## 6.Bibliografía
