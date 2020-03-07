@@ -92,7 +92,7 @@ También hrabrá un botón para reanudar la partida.
 ![InventoryMenu](https://i.imgur.com/4U1sn5a.png)
 
 ### 1.8.- Menú de Alijo
-Muestra la lista de objetos y la cantidad de oro que se haya guardado en el [alijo](#stash). Al hacer click izquierdo sobre uno de los objetos se podrá ver información detalla sobre él además de darle la opción al jugador de moverlo a inventario.
+Muestra la lista de objetos y la cantidad de oro que se haya guardado en el [alijo](#stash). Al hacer click izquierdo sobre uno de los objetos se podrá ver información detalla sobre él y con click derecho se añade al inventario.
 
 También habrá un botón para reanudar partida.
 
@@ -188,7 +188,7 @@ Para guardar partida es necesario estar en el barco, se guardará el estado actu
 Se podrán crear 3 partidas distintas sobre el juego, en el menú de selección de partida se preguntará cual de las tres se quiere cargar y se jugará sobre ella.
 
 #### <a name = "stash"></a>2.2.5.- Alijo
-Situado en el barco y sirve para guardar los objetos y el oro que no quiera llevar encima el jugador, de esta manera, si el jugador es derrotado no se pierde el oro del alijo.
+Está situado en el barco y sirve para guardar los objetos y el oro que no quiera llevar encima el jugador, de esta manera, si el jugador es derrotado no se pierde el oro del alijo.
 
 #### <a name = "inventario"></a>2.2.6.- Inventario
 Lleva una lista de los objetos que haya conseguido el jugador y el equipamento actual (pechera, calzado, guantes, arma cuerpo a cuerpo, arma a distancia, habilidades y objetos consumibles). Cada vez que el jugador adquiere un objeto se añade inmediatamente al invertario. El inventario se puede abrir en cualquier momento de la partida, así como hacer uso de sus objetos.
