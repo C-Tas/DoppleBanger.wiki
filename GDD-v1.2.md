@@ -17,6 +17,7 @@ Desarrollado con C++ y bibliotecas del mismo como SDL. Narrativa original del eq
 ### 0.1.- Versiones del documento
 - Versión 1.0 22/02/2020
 - Versión 1.1 01/03/2020
+- Versión 1.2 14/03/2020
 
 ## 1.- Menús e interfaz
 ### 1.1.- Menú de inicio
@@ -26,7 +27,10 @@ El menú de inicio del juego consistirá en una pantalla donde se observarán lo
 - **Cargar partida:** mostrara la **pantalla de selección de partida** para cargar una partida creada. En caso de no existir partidas guardadas el botón estará deshabilitado.
 - **Controles:** mostrará la **pantalla de controles**.
 - **Créditos:** mostrará la **pantalla de créditos**.
+- **Salir:** para salir del juego.
 - **Audio:** para activar o desactivar el audio.(Estará representado con un icono).
+
+Este menú no tiene estética pixel-art.
 
 #### 1.1.1.- Pantalla de selección de partida
 En caso de existir al menos una partida guardada, se mostrará lo siguiente: 
@@ -37,17 +41,25 @@ En caso de existir al menos una partida guardada, se mostrará lo siguiente:
 
 Habrá un botón para volver al menú principal además de un fondo (gráfico y musical) coherente a la temática del juego.
 
+Este menú no tiene estética pixel-art.
+
 ####  1.1.1.- Pantalla de controles
 Mostrará una imagen con los controles.
-Habrá un botón para volver al menú anterior(puede ser el menú principal o el menú de pausa) además de un fondo (gráfico y musical) coherente a la temática del juego.
+Habrá un botón para volver al menú anterior (puede ser el menú principal o el menú de pausa) además de un fondo (gráfico y musical) coherente a la temática del juego.
+
+Este menú no tiene estética pixel-art.
 
 #### 1.1.2.- Pantalla de créditos
 Muestra una lista de los nombres de los desarrolladores.
 
 Hay un botón para volver al menú principal además de un fondo (gráfico y musical) coherente a la temática del juego.
 
+Este menú no tiene estética pixel-art.
+
 ### <a name = "mapa"></a>1.2.- Interfaz de selección de nivel
-Muestra una pantalla en la que se observa el [_Mapatata_](#map_tata), mapamundi accesible solo desde el [barco](#barco). Muestra las islas disponibles y al hacer click izquierdo en una de ellas se reanudará partida en la isla pulsada.
+Muestra una pantalla en la que se observa el [_Mapatata_](#map_tata), mapamundi accesible solo desde el [barco](#barco), concretamente al pulsar el timón. Muestra las islas disponibles y al hacer click izquierdo en una de ellas se reanudará partida en la isla pulsada y se quitará el mapa de la pantalla, permaneciendo en el barco.
+
+Este menú no tiene estética pixel-art.
 
 ### 1.3.- Interfaz durante el *gameplay*
 El HUD en pantalla estará compuesto por los siguientes elementos:
@@ -55,9 +67,11 @@ El HUD en pantalla estará compuesto por los siguientes elementos:
 - **Maná:** muestra la cantidad de maná disponible. 
 - **Vida:** indica la vida restante del jugador.
 - **Habilidades:** indica la configuración de botones de las habilidades activas y su atajo de teclado.
-- **Obj:** indica la configuración de botones de los objetos y su atajo de teclado.
+- **Objetos:** indica la configuración de botones de los objetos y su atajo de teclado.
 - **Puntos de hazaña:** muestra los puntos de hazaña totales.
 - **Vida enemigo final:** barra visible cuando se luche contra un [enemigo final](#finalBoss). Muestra la cantidad de vida restante del enemigo final contra el que se lucha.
+
+El HUD tiene estética pixel-art.
 
 ![HUD](https://i.imgur.com/Fik07Ky.png)
 
@@ -65,57 +79,76 @@ El HUD en pantalla estará compuesto por los siguientes elementos:
 Muestra el menú de pausa donde se observan los siguientes botones:
 - **Reanudar:** reanuda la partida actual
 - **Menú principal:** se sale de la partida actual sin guardar y vuelve al menú inicial.
-- **Mute:** activa/desactiva el audio del juego.
 - **Controles:** muestra la pantalla de controles.
+- **Mute:** activa/desactiva el audio del juego.
+
+Este menú no tiene estética pixel-art.
 
 ### <a name = "puerta"></a>1.5.- Menú de guardado
-Muestra una pantalla similar a la **pantalla de selección de partida** donde el jugador podrá guardar su progreso pulsando uno de los 3 botones habilitados para ello. Una vez se pulse , si no existe partida, se pedirá un código identificativo y, en caso de que exista, se advertirá al jugador de va a sobreescribir una partida existente.
+Muestra una pantalla similar a la **pantalla de selección de partida** donde el jugador podrá guardar su progreso pulsando uno de los 3 botones habilitados para ello. Una vez se pulse, si no existe partida, se pedirá un código identificativo y, en caso de que exista, se advertirá al jugador de va a sobreescribir una partida existente.
 
 Hay un botón para volver al menú principal y otro para reanudar la partida además de un fondo (gráfico y musical) coherente a la temática del juego.
+
+Este menú no tiene estética pixel-art.
 
 ### <a name = "skill_menu"></a>1.6.- Menú de habilidades
 Este menú estará dividido en dos partes: 
 - **Árbol:** situado en la parte izquierda, muestra las distintas ramas de habilidades mejorables. Encima suya se muestra la cantidad de [puntos de hazaña](#puntos_h) totales. En caso de que el jugador posea los puntos de hazaña suficientes para usar en alguna habilidad y ésta no haya sido desbloqueada, el botón para su mejora estará habilitado y al pulsarse se preguntará al jugador si está seguro de su elección. En caso afirmativo se desbloqueará la habilidad en cuestión y posteriormente podrá ser equipada en una de las teclas de habilidad disponibles.
 
-- **Descripción:** situado en la parte derecha, muestra una descripción sobre la habilidad pulsada en la parte superior. En la parte inferior se mostrará la configuración de controles de las habilidades, que pueden ser modificados desde este menú.
+- **Descripción:** situado en la parte derecha, muestra una descripción sobre la habilidad pulsada en la parte superior. En la parte inferior se mostrará la configuración de controles de las habilidades (Q, W, E, R), que pueden ser modificados (todos menos la 'R') desde este menú.
+
+Hay también un botón para reanudar a la partida en la esquina superior derecha.
+
+Este menú tiene estética pixel-art.
 
 ![SkillsMenu](https://i.imgur.com/lMUw85t.png)
 
 ### 1.7.- Menú de Inventario
 Este menú estará dividido en dos partes:
-- **Equipamento:** ocupará la parte izquierda de la pantalla y mostrará los objetos que se hayan equipado. Justo de bajo de esto se podrá observar información sobre el estado del jugador(vida, maná, velocidad de movimiento...).
+- **Equipamiento:** ocupará la parte izquierda de la pantalla y mostrará los objetos que se hayan equipado. Justo de bajo de esto se podrá observar información sobre el estado del jugador(vida, maná, velocidad de movimiento...).
 
-- **Lista de objetos:** ocupará la parte derecha de la pantalla  mostrará los objetos no equipados. Al hacer click izquierdo sobre uno de ellos se podrá ver informacción sobre él en la parte inferior de la pantalla y con el click derecho se equipará. Esta información muestra los efectos que tendrá el objeto sobre el jugador y una breve descripción sobre él.
+- **Lista de objetos:** ocupará la parte derecha de la pantalla  mostrará los objetos no equipados en forma de lista, apareciendo en pantalla de 6 en 6, con un botón para pasar a los siguientes 6.
 
-También hrabrá un botón para reanudar la partida.
+Al hacer click izquierdo sobre cualquier objeto se podrá ver información sobre él en la parte inferior derecha de la pantalla y con el click derecho se equipará o desequipará, según su estado. La información muestra los efectos que tendrá el objeto sobre el jugador y una breve descripción sobre él.
+
+También habrá un botón para reanudar la partida en la esquina superior derecha.
+
+Este menú tiene estética pixel-art.
 
 ![InventoryMenu](https://i.imgur.com/4U1sn5a.png)
 
 ### 1.8.- Menú de Alijo
-Muestra la lista de objetos y la cantidad de oro que se haya guardado en el [alijo](#stash). Al hacer click izquierdo sobre uno de los objetos se podrá ver información detalla sobre él y con click derecho se añade al inventario.
+Muestra la lista de objetos del [alijo](#stash) en la parte izquierda y la lista de objetos del inventario en la derecha, así como la cantidad de oro que hay en cada sitio. Al hacer click izquierdo sobre uno de los objetos se podrá ver información detalla sobre él y con click derecho cambia del inventario al alijo o viceversa.
 
 También habrá un botón para reanudar partida.
 
+Este menú tiene estética pixel-art.
+
 ### 1.9.- Menú de la tienda
-Muestra la lista de los objetos que se venden en la [tienda](#shop). Cada objeto visible es un botón que al pulsarse mostrará información sobre él en el panel de descripción de objetos. Esta información dependerá del objeto escogido, pero en general muestra el precio, los efectos que tendrá sobre el jugador y una breve descripción sobre él.
+Muestra la lista de los objetos que se venden en la [tienda](#shop) a la izquierda, y la lista del inventario a la derecha junto con el dinero. Cada objeto visible es un botón que al pulsarse mostrará información sobre él en el panel de descripción de objetos, situado abajo a la derecha. Esta información dependerá del objeto escogido, pero en general muestra el precio, los efectos que tendrá sobre el jugador y una breve descripción sobre él.
+Al hacer click derecho en un objeto se comprará (o venderá, si es de nuestro inventario).
 
 También habrá un botón para reanudar la partida.
 
+Este menú tiene estética pixel-art.
+
 ## 2.- Jugabilidad
-La jugabilidad gira en torno a la superación de zonas plagadas de enemigos, haciendo uso de distintos tipos de habilidades y ataques para lograrlo. Según se avance en el juego se proveerá de nuevo y mejorado equipamiento al jugador para dar sensación de progreso y refrescar el _gameplay_ con estilos de juego distintos.
+La jugabilidad gira en torno a la superación de zonas plagadas de enemigos, haciendo uso de distintos tipos de habilidades y ataques para lograrlo. Según se avance en el juego se proveerá de nuevo y mejorado equipamiento al jugador para dar sensación de progreso y refrescar el _gameplay_ con estilos de juego distintos, también irán apareciendo nuevos y más fuertes enemigos conforme se avance en las islas.
 
 ### 2.1.- Mecánicas
 - **Click izquierdo:** movimiento y ataque cuerpo a cuerpo (sobre un enemigo).
 - **Click derecho del ratón:** ataque a distancia.
-- **Teclas de habilidad:** utiliza una [habilidad](#skills). Se usarán 3 teclas por defecto, no configurables, que se pueden asignar a distintas habilidades. Además existe una cuarta tecla que solo podrá asignar habilides de la rama del clon.
+- **Teclas de habilidad:** utiliza una [habilidad](#skills). Se usarán 3 teclas por defecto (Q, W, E y R), no configurables, que se pueden asignar a distintas habilidades. Además existe una cuarta tecla que solo podrá asignar habilides de la rama del clon.
 - **Tecla de grito:** ejecuta un efecto sonoro diciendo _YAAARR_.
-- **Teclas de objeto:** utiliza un [objeto](#items). Se usarán 2 teclas por defecto, no configurables, que se pueden asignar a distintos objetos.
+- **Teclas de objeto:** utiliza un [objeto](#items). Se usarán 2 teclas por defecto (numpad 1 y 2), no configurables, que se pueden asignar a distintos objetos desde el menú de inventario.
 - **Tecla de inventario:** abre el [inventario](#inventario).
-- **Tecla de árbol de habilidades::** habilita un [menú](#skill_) donde se pueden ver las habilidades equipadas, desbloqueadas y bloqueadas.
+- **Tecla del menú de habilidades::** habilita un [menú](#skill_) donde se pueden ver las habilidades equipadas, desbloqueadas y bloqueadas.
 - **Tecla de pausa:** habilita el [menú de pausa](#pause_state).
+
 #### <a name = "puntos_h"></a>2.1.1.- Puntos de hazaña
 Son puntos que sirven para subir de nivel las [habilidades](#skills).
-Se consiguen matando enemigos y completando [misiones secundarias](#quest_2) y se pueden usar cuando el jugador pulse la tecla de habilidades.
+Se consiguen matando enemigos y completando [misiones secundarias](#quest_2).
+Se usan desde el menú de habilidades.
 
 #### <a name = "stats"></a>2.1.2.- Características y propiedades del personaje
     
@@ -131,7 +164,7 @@ Las características varían en función de los [objetos](#items) encontrados a 
 
 - **Daño:** es el daño que inflige el jugador con los ataques básicos(melee y a distancia). Puede aumentar con [_Invencible_](#invencible) y variar con [armas cuerpo a cuerpo](#arma_melee) y [pociones de daño](#poc_dmg).
 
-- **Crítico:** probabilidad de infligir una cantidad mayor de daño realizar ataques básicos (melee y a distancia). Puede aumentar con [_Invencible_](#invencible) y variar con [guantes](#guantes) y [pociones de crítico](#poc_critico).
+- **Crítico:** probabilidad de infligir una cantidad mayor de daño al realizar ataques básicos (melee y a distancia). Puede aumentar con [_Invencible_](#invencible) y variar con [guantes](#guantes) y [pociones de crítico](#poc_critico).
 
 - **Velocidad de movimiento:** representa la velocidad a la que el jugador se podrá mover durante el juego. Puede variar con [calzado](#calzado) y con [pociones de velocidad](#poc_vel).
 
@@ -148,16 +181,16 @@ Se distinguen dos tipos de habilidades:
 
 Todas las habilidades activas gastan [maná](#stats).
 
-|Rama| Activa| Pasiva| Activa|
+|Rama|Mejora 1|Mejora 2|Mejora 3|
 |-|-|-|-|
-|Clon| Parálisis| Reflejo| Autodestrucción|
-|Combate| Golpe fuerte| Invencible| Torbellino| 
-|Precisión| Perforación| Pistolero raudo| Rebote|   
+|Clon|Liberación I (pasiva)|Autodestrucción (activa)|Liberación II (pasiva)|
+|Combate|Golpe fuerte (activa)|Invencible (pasiva)|Torbellino (activa)| 
+|Precisión|Perforación (activa)|Pistolero raudo (pasiva)|Rebote (activa)|   
 
-Cada vez que el jugador mate a un enemigo conseguirá [puntos de hazaña](#puntos_h) que puede invertir en tres ramas.
+Cada vez que el jugador mate a un enemigo conseguirá [puntos de hazaña](#puntos_h) que puede invertir en tres ramas:
 
-- **Rama clon:** por defecto, se tiene una habilidad que se tiene desde el principio del juego. Al ejecutar esta habilidad se invoca a ún fantasma inmóvil que atrae a los enemigos (como señuelo). Es la rama que se centra en la mejora del fantasma. 
-    - **Liberación I:** ataca con los stats al 50% del jugador
+- **Rama clon:** habilidad que se tiene desde el principio del juego. Al ejecutar esta habilidad se invoca a un fantasma inmóvil que atrae a los enemigos (como señuelo). Es la rama que se centra en la mejora del fantasma. 
+    - **Liberación I:** ataca con los stats al 50% del jugador.
     - **Autodestrucción:** inflige una cantidad concreta de daño a los enemigos dentro del área de efecto. Tras ello, el fantasma desaparece. 
     - **Liberación II:** ataca con lo stats al 100% del jugador.
 
@@ -174,43 +207,43 @@ Cada vez que el jugador mate a un enemigo conseguirá [puntos de hazaña](#punto
 ### 2.2.- Dinámicas
 
 #### 2.2.1.- Objetivo principal
-El objetivo es encontrar el tesoro que se encuentra en la última isla, para acceder a ella es necesario completar primero el mapa a través del recorrido de las islas anteriores.
+El objetivo es encontrar el tesoro que se encuentra en la última isla, tras derrotar al jefe final que se encuentra en ella, para acceder a esta isla es necesario completar primero el mapa a través del recorrido de las islas anteriores.
 
 #### 2.2.3. Ganar
 El jugador ganará cuando cumpla el objetivo.
 
 #### <a name = "perder"></a>2.2.2. Perder
-Cuando los puntos de salud del jugador llegan a cero, se pierde todo el oro que lleves en el inventario y vuelves al [barco](#barco) (atracado en la isla actual). El dinero que hubiese guardado en el barco se mantiene, así como el resto de objetos.
+Cuando los puntos de salud del jugador llegan a cero, se pierde todo el oro, lo que lleves en el inventario (a excepción de lo que lleves equipados) y vuelves al [barco](#barco) (atracado en la isla actual). El dinero que hubiese guardado en el barco se mantiene, así como los objetos del alijo.
 
 #### 2.2.4.- Guardar y cargar
-Para guardar partida es necesario estar en el barco, se guardará el estado actual del juego, eso incluye: la isla actual, el alijo, el inventario, habilidades equipadas, las teclas asignadas a las habilidades y objetos (atajos de teclado), misiones completadas, islas desbloqueadas y la rama de habilidades y puntos de hazaña no usados.
+Para guardar partida es necesario estar en el barco, pulsando en la trampilla de la habitación, se guardará el estado actual del juego, eso incluye: la isla actual, el alijo, el inventario, habilidades equipadas, las teclas asignadas a las habilidades y objetos (atajos de teclado), misiones completadas, islas desbloqueadas y la rama de habilidades y puntos de hazaña no usados.
 
 Se podrán crear 3 partidas distintas sobre el juego, en el menú de selección de partida se preguntará cual de las tres se quiere cargar y se jugará sobre ella.
 
 #### <a name = "stash"></a>2.2.5.- Alijo
-Está situado en el barco y sirve para guardar los objetos y el oro que no quiera llevar encima el jugador, de esta manera, si el jugador es derrotado no se pierde el oro del alijo.
+Está situado en el barco y sirve para guardar los objetos y el oro que no quiera llevar encima el jugador, de esta manera, si el jugador es derrotado no se pierde el oro ni objetos del alijo.
 
 #### <a name = "inventario"></a>2.2.6.- Inventario
-Lleva una lista de los objetos que haya conseguido el jugador y el equipamento actual (pechera, calzado, guantes, arma cuerpo a cuerpo, arma a distancia, habilidades y objetos consumibles). Cada vez que el jugador adquiere un objeto se añade inmediatamente al invertario. El inventario se puede abrir en cualquier momento de la partida, así como hacer uso de sus objetos.
+Lleva una lista de los objetos que haya conseguido el jugador y el equipamiento actual (pechera, calzado, guantes, arma cuerpo a cuerpo, arma a distancia, habilidades y objetos consumibles). Cada vez que el jugador adquiere un objeto se añade inmediatamente al invertario. El inventario se puede abrir en cualquier momento de la partida, así como hacer uso de sus objetos.
 
-Se podrán mover objetos del inventario al alijo cuando se esté en el barco.
+Se podrán mover objetos del inventario al alijo y viceversa cuando se esté en el barco.
 
 #### <a name = "chest"></a>2.2.7.- Cofres
- A lo largo del juego se podrán encontrar baúles que contengan [objetos](#items) útiles para el jugador. Los baúles se generan en posiciones aleatorias de la zona cuando se haya acabado con todos los enemigos. Los objetos también serán aleatorios acordes al nivel de la [isla](#isla) y de la zona.
+A lo largo del juego se podrán encontrar baúles que contengan [objetos](#items) útiles para el jugador. Los baúles se generan en posiciones aleatorias de la zona cuando se haya acabado con todos los enemigos. Los objetos también serán aleatorios acordes al nivel de la [isla](#isla) y de la zona.
 
 #### <a name = "map_tata"></a>2.2.8.- Mapatata
-Mapamundi accesible solo desde el barco. En un principio estará incompleto y cada isla terminada desbloquea un cacho nuevo del mapa. El último trozo del mapa muestra una isla desconocida en la que se encuentra el tesoro objetivo.
+Mapamundi accesible solo desde el barco. En un principio estará incompleto y cada isla terminada desbloquea un cacho nuevo del mapa, siendo un total de 3 trozos. El último trozo del mapa muestra una isla desconocida en la que se encuentra el tesoro objetivo.
 
 #### <a name = "shop"></a>2.2.9.- Tienda
 Es la zona del [barco](#items) en la que se pueden comprar diversos [objetos](#items) en función de la última isla desbloqueada, de manera que los objetos se actualicen cada vez que se desbloquee una nueva isla. Además, todos los objetos del juego se pueden vender a cambio de oro.
 
-- **Oro:** el oro se consigue matando enemigos y mediante [cofres](#chest). Se usa para poder comprar [objetos](#items) en la tienda.
+- **Oro:** el oro se consigue matando enemigos, mediante [cofres](#chest) y vendiendo objetos. Se usa para poder comprar [objetos](#items) en la tienda.
 
 ## 3.- Estética
 En general el arte del juego será pixelart, a excepción de los siguientes elementos:
 
     Menú principal, menú de selección de nivel (Mapatata), pantalla de crédito, 
-    "Storyboard", cuadros de diálogos, botones de las interfaces anteriormente nombradas.
+    "Storyboard", personaje que habla, botones de las interfaces anteriormente nombradas.
 
 Por otro lado, la música será animada y los efectos de sonido serán coherentes a la temática y a la ambientación del juego.
 
@@ -349,7 +382,7 @@ Las islas estarán diseñadas por diversass temáticas:
     - Zona única con un Enemigo final.
 
 #### <a name = "barco"></a>4.5.2.- Barco
-Es la instancia de reinicio donde el jugador revive cuando [pierde](#perder) y en la que el jugador podrá hacer uso del [alijo](#stash), acceder al [mapa](#mapa) mediante la interacción con el timón y guardar partida interactuando con la puerta de la habitación, mostrando la [interfaz](#puerta) correspondiente. Además se podrán encontrar diversos [personajes](#personajes) en el barco, así como la [tienda](#shop). Cada vez que el jugador entre en el barco se restablecerá toda la [vida](#stats) y se restablecerán los enemigos [reiniciables](#respawn) y los cofres de la isla.
+Es la instancia de reinicio donde el jugador revive cuando [pierde](#perder) y en la que el jugador podrá hacer uso del [alijo](#stash), acceder al [mapa](#mapa) mediante la interacción con el timón y guardar partida interactuando con la trampilla de la habitación, mostrando la [interfaz](#puerta) correspondiente. Además se podrán encontrar diversos [personajes](#personajes) en el barco (algunos desbloqueados con misiones secundarias), así como la [tienda](#shop). Cada vez que el jugador entre en el barco se restablecerá toda la [vida](#stats) y se restablecerán los enemigos [reiniciables](#respawn) y los cofres de la isla.
 
 ### <a name = "items"></a>4.6.- Objetos
 Son elementos del juego que otorgan beneficios al jugador. Todos los objetos se pueden vender a través de la [tienda](#shop).
