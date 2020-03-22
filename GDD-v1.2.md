@@ -37,7 +37,8 @@ En caso de existir al menos una partida guardada, se mostrará lo siguiente:
 
      3 botones que contienen información de la partida guardada en caso de la hubiera. 
      Si no hay partida guardada, entonces el botón estará deshabilitado.
-     Una vez se seleccione uno de los botones se cambiará la interfaz para mostrar el contenido del juego.
+     Una vez se seleccione uno de los botones se cambiará la interfaz para mostrar el 
+     contenido del juego.
 
 Habrá un botón para volver al menú principal además de un fondo (gráfico y musical) coherente a la temática del juego.
 
