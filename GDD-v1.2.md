@@ -191,9 +191,9 @@ Todas las habilidades activas gastan [maná](#stats).
 Cada vez que el jugador mate a un enemigo conseguirá [puntos de hazaña](#puntos_h) que puede invertir en tres ramas:
 
 - **Rama clon:** habilidad que se tiene desde el principio del juego. Al ejecutar esta habilidad se invoca a un fantasma inmóvil que atrae a los enemigos (como señuelo). Es la rama que se centra en la mejora del fantasma. 
-    - **Liberación I:** ataca con los stats al 50% del jugador.
+    - **Liberación I:** ataca a distancia con los stats al 50% del jugador.
     - **Autodestrucción:** inflige una cantidad concreta de daño a los enemigos dentro del área de efecto. Tras ello, el fantasma desaparece. 
-    - **Liberación II:** ataca con lo stats al 100% del jugador.
+    - **Liberación II:** ataca a distancia con lo stats al 100% del jugador.
 
 - **Rama combate:** se centra en el combate cuerpo a cuerpo.
     - **Golpe fuerte:** carga daño al siguiente ataque básico.
@@ -233,7 +233,7 @@ Se podrán mover objetos del inventario al alijo y viceversa cuando se esté en 
 A lo largo del juego se podrán encontrar baúles que contengan [objetos](#items) útiles para el jugador. Los baúles se generan en posiciones aleatorias de la zona cuando se haya acabado con todos los enemigos. Los objetos también serán aleatorios acordes al nivel de la [isla](#isla) y de la zona.
 
 #### <a name = "map_tata"></a>2.2.8.- Mapatata
-Mapamundi accesible solo desde el barco. En un principio estará incompleto y cada isla terminada desbloquea un cacho nuevo del mapa, siendo un total de 3 trozos. El último trozo del mapa muestra una isla desconocida en la que se encuentra el tesoro objetivo.
+Mapamundi accesible solo desde el barco. En un principio estará incompleto y cada isla terminada desbloquea un cacho nuevo del mapa, siendo un total de 3 trozos. El último trozo del mapa muestra una isla desconocida en la que se encuentra el tesoro final.
 
 #### <a name = "shop"></a>2.2.9.- Tienda
 Es la zona del [barco](#items) en la que se pueden comprar diversos [objetos](#items) en función de la última isla desbloqueada, de manera que los objetos se actualicen cada vez que se desbloquee una nueva isla. Además, todos los objetos del juego se pueden vender a cambio de oro.
@@ -295,12 +295,9 @@ Esta isla era distinta a las demás. A diferencia de las anteriores, que a parte
 
 <a name = "finalBoss"></a> **Enemigo final:** se trata de un tipo de enemigo único que se encuentra sólo al final de cada isla. Derrotarlo desbloquea el acceso al siguiente nivel si lo hubiere. No reiniciable.
 
-- <a name = "crab"></a>**Cangrejo:** animal caribeño salvaje y hostil que ataca cuerpo a cuerpo con sus pinzas para proteger su territorio. Se trata de un [enemigo común](#enem-comun) que se convierte en [enemigo poderoso](#enem_power) de la zona 1 de la isla 1.
-<!-- Ataque cuerpo. Aparece en todas las zonas de la isla 1. Primer cheto de la zona 1. -->
+- <a name = "crab"></a>**Cangrejo:** animal caribeño salvaje y hostil que ataca cuerpo a cuerpo con sus pinzas para proteger su territorio. Se trata de un [enemigo común](#enem-comun) que se encuentra en la isla 1 y se convierte en [enemigo poderoso](#enem_power) de la zona 1 de la isla 1. Realiza movimientos en triángulo, de manera que si el jugador choca con él pierde vida.
 
-- <a name = "monkey"></a>**Mono Lanzacocos:** peculiar primate que utiliza los cocos como arma lanzándolos, con gran potencia, deja chichones y alguna que otra hemorragia. Se trata de un [enemigo común](#enem-comun). Se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 1.
-
- <!-- Ataque a distancia. Aparece a partir de la zona 2 y aparece en el resto de zonas. Cheto de la zona 2. -->
+- <a name = "monkey"></a>**Mono Lanzacocos:** peculiar primate que utiliza los cocos como arma lanzándolos, con gran potencia, deja chichones y alguna que otra hemorragia. Se trata de un [enemigo común](#enem-comun) que se encuentra en la isla 1 a partir de la zona 2 y se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 1.
 
 - <a name = "pirate_enem"></a>**Pirata náufrago:** los piratas de Cleón que sobrevivieron están por estas islas viviendo como pueden; se hicieron compañeros de las demás criaturas a excepción del Kraken. Sin embargo, cuando detectan una amenaza no se lo piensan antes de atacar con su espada o disparar con su pistola. Se trata de un [enemigo común](#enem-comun).
 
@@ -308,7 +305,8 @@ Esta isla era distinta a las demás. A diferencia de las anteriores, que a parte
 
 - <a name = "boss1"></a>**Kraken:** ser de grandes dimensiones que habita el puerto de la isla, lo que hace que sea imposible atracar allí. Es muy hostil y lo arrasa todo a su paso, ninguna criatura se atreve a estar cerca de su territorio. Si alguien se acerca demasiado, el kraken atacará cuerpo a cuerpo con sus tentáculos, pero si se está lo suficientemente lejos arrojará tinta ralentizando el movimiento e infligiendo daño al impactar. El puerto, además, está constituido por diversos huecos por los que se mueve la criatura. Se trata del [enemigo final](#finalBoss) de la isla 1.
 
-**ATAQUES Y HABILIDADES:**  
+**ATAQUES Y HABILIDADES:**
+  
     - **Azote:** ataca cuerpo a cuerpo con los tentáculos.
     - **Barrido:** ataca cuerpo a cuerpo con los tentáculos infligiendo daño en un área determinada.
     - **Splash:** ataca a distancia lanzando un chorro de tinta, la cual disminuye la velocidad de movimiento durante un tiempo y además inflige daño al jugador.
@@ -369,9 +367,9 @@ Las islas estarán diseñadas con diversas temáticas:
 - **1ª isla (Temática del caribe):**    
     |Zona| Enemigos comunes| Enemigos poderosos| Enemigo final|
     |-|-|-|-|
-    |1| 2| 1| 0|
-    |2| 3| 1| 0|
-    |3| 3| 0| 1|
+    |1| [Cangrejo](#crab) + [Mono Lanzacocos](#monkey)| Cangrejo| x|
+    |2| Los comunes anteriores + [Pirata Náufrago](#pirate_enem)| Mono Lanzacocos| x|
+    |3| Los comunes anteriores| x| [Kraken](#boss1)|
 - **2ª isla (Temática fantasmal):**
     |Zona| Enemigos comunes| Enemigos poderosos| Enemigo final|
     |-|-|-|-|
