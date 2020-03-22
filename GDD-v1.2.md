@@ -299,7 +299,7 @@ Esta isla era distinta a las demás. A diferencia de las anteriores, que a parte
 
 - <a name = "monkey"></a>**Mono Lanzacocos:** peculiar primate que utiliza los cocos como arma lanzándolos, con gran potencia, deja chichones y alguna que otra hemorragia. Se trata de un [enemigo común](#enem-comun) que se encuentra en la isla 1 a partir de la zona 2 y se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 1.
 
-- <a name = "pirate_enem"></a>**Pirata náufrago:** los piratas de Cleón que sobrevivieron están por estas islas viviendo como pueden; se hicieron compañeros de las demás criaturas a excepción del Kraken. Sin embargo, cuando detectan una amenaza no se lo piensan antes de atacar con su espada o disparar con su pistola. Se trata de un [enemigo común](#enem-comun) que aparece en la isla 1 a partir de la zona 2 y en la isla 2 a partir de la zona 3.
+- <a name = "pirate_enem"></a>**Pirata náufrago:** pirata de Cleón que sobrevivió y está por estas islas viviendo como puede; se hizo compañero de las demás criaturas a excepción del Kraken. Sin embargo, cuando detecta una amenaza no se lo piensa antes de atacar con su espada o disparar con su pistola. Se trata de un [enemigo común](#enem-comun) que aparece en la isla 1 a partir de la zona 2 y en la isla 2 a partir de la zona 3.
 
 - <a name = "boss1"></a>**Kraken:** ser de grandes dimensiones que habita el puerto de la isla, lo que hace que sea imposible atracar allí. Es muy hostil y lo arrasa todo a su paso, ninguna criatura se atreve a estar cerca de su territorio. Si alguien se acerca demasiado, el kraken atacará cuerpo a cuerpo con sus tentáculos, pero si se está lo suficientemente lejos arrojará tinta ralentizando el movimiento e infligiendo daño al impactar. El puerto, además, está constituido por diversos huecos por los que se mueve la criatura. Se trata del [enemigo final](#finalBoss) de la isla 1.
 Estos son los ataques y las habilidades del enemigo:
@@ -311,9 +311,9 @@ Estos son los ataques y las habilidades del enemigo:
       jugador, se desplazará al punto más cercano y si está cerca, se desplazará al punto más lejano, realizará _Splash_ y 
       se moverá nuevamente al punto más cercano.
 
-- <a name = "wolves"></a>**Lobos leprosos:** moribundos y hambrientos se lanzan al cuello de la presa para desgarrar la piel con sus afilados dientes. Se trata de un [enemigo común](#enem-comun) que aparece en la isla 2 y se convierte en [enemigo poderoso](#enem_power) de la zona 1 de la isla 2.
+- <a name = "wolves"></a>**Lobo leproso:** moribundo y hambriento se lanza al cuello de la presa para desgarrar la piel con sus afilados dientes. Se trata de un [enemigo común](#enem-comun) que aparece en la isla 2 y se convierte en [enemigo poderoso](#enem_power) de la zona 1 de la isla 2.
 
-- <a name = "bones"></a>**Esqueletos:** son los restos de las personas que han muerto en la isla, que por alguna razón han vuelto a la vida, pero solo en forma de huesos. Los esqueletos utilizan una de sus costillas para atacar a distancia y con magia consiguen que el proyectil vuelva hacia ellos infligiendo daño en la ida y en la vuelta (solo una vez por recorrido de ida o vuelta). Se trata de un [enemigo común](#enem-comun) que aparece en la isla 2 y se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 2.
+- <a name = "bones"></a>**Esqueleto:** son los restos de las personas que han muerto en la isla, que por alguna razón han vuelto a la vida, pero solo en forma de huesos. Utiliza una de sus costillas para atacar a distancia y con magia consigue que el proyectil vuelva hacia él infligiendo daño en la ida y en la vuelta (solo una vez por recorrido de ida o vuelta). Se trata de un [enemigo común](#enem-comun) que aparece en la isla 2 y se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 2.
 
  <!-- Lanza una de sus costillas en forma de boomerang, infligiendo daño en la ida y en la vuelta. Aparece en la zona 1 de la isla 2. Cheto de la zona 2. -->
 
@@ -356,14 +356,14 @@ Las islas estarán diseñadas con diversas temáticas:
     |Zona| Enemigos comunes| Enemigos poderosos| Enemigo final|
     |-|-|-|-|
     |1| [Cangrejo](#crab) + [Mono Lanzacocos](#monkey)| Cangrejo| x|
-    |2| Los comunes anteriores + [Pirata Náufrago](#pirate_enem)| Mono Lanzacocos| x|
-    |3| Los comunes anteriores| x| [Kraken](#boss1)|
+    |2| Cangrejo + Mono Lanzacocos + [Pirata Náufrago](#pirate_enem)| Mono Lanzacocos| x|
+    |3| Cangrejo + Mono Lanzacocos + Pirata Náufrago| x| [Kraken](#boss1)|
 - **Isla fantasmal:**
     |Zona| Enemigos comunes| Enemigos poderosos| Enemigo final|
     |-|-|-|-|
     |1| [Lobo leproso](#wolves) + [Esqueleto](#bones)| Lobo leproso| x|
-    |2| Los comunes anteriores + [Calabaza](#pumpkin)| Esqueleto| x|
-    |3| Los comunes anteriores + [Pirata Náufrago](#pirate_enem)| Calabaza| x|
+    |2| Lobo leproso + Esqueleto + [Calabaza](#pumpkin)| Esqueleto| x|
+    |3| Lobo leproso + Esqueleto + Calabaza + [Pirata Náufrago](#pirate_enem)| Calabaza| x|
     |4| Esqueleto| x| [Magordito](#boss2)
 
 - **Isla volcánica:** 
