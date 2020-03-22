@@ -306,11 +306,13 @@ Esta isla era distinta a las demás. A diferencia de las anteriores, que a parte
 - <a name = "boss1"></a>**Kraken:** ser de grandes dimensiones que habita el puerto de la isla, lo que hace que sea imposible atracar allí. Es muy hostil y lo arrasa todo a su paso, ninguna criatura se atreve a estar cerca de su territorio. Si alguien se acerca demasiado, el kraken atacará cuerpo a cuerpo con sus tentáculos, pero si se está lo suficientemente lejos arrojará tinta ralentizando el movimiento e infligiendo daño al impactar. El puerto, además, está constituido por diversos huecos por los que se mueve la criatura. Se trata del [enemigo final](#finalBoss) de la isla 1.
 
 **ATAQUES Y HABILIDADES:**
-  
     - **Azote:** ataca cuerpo a cuerpo con los tentáculos.
     - **Barrido:** ataca cuerpo a cuerpo con los tentáculos infligiendo daño en un área determinada.
-    - **Splash:** ataca a distancia lanzando un chorro de tinta, la cual disminuye la velocidad de movimiento durante un tiempo y además inflige daño al jugador.
-    - **Nado rápido:** el Kraken se desplaza a uno de los puntos restantes del puerto, de manera que si está lejos del jugador, se desplazará al punto más cercano y si está cerca, se desplazará al punto más lejano, realizará _Splash_ y se moverá nuevamente al punto más cercano.
+    - **Splash:** ataca a distancia lanzando un chorro de tinta, la cual disminuye la velocidad de movimiento durante un 
+      tiempo y además inflige daño al jugador.
+    - **Nado rápido:** el Kraken se desplaza a uno de los puntos restantes del puerto, de manera que si está lejos del 
+      jugador, se desplazará al punto más cercano y si está cerca, se desplazará al punto más lejano, realizará _Splash_ y 
+      se moverá nuevamente al punto más cercano.
 
 - <a name = "wolves"></a>**Lobos leprosos:** moribundos y hambrientos se lanzan al cuello de la presa para desgarrar la piel con sus afilados dientes. Se trata de un [enemigo común](#enem-comun). Se convierte en [enemigo poderoso](#enem_power) de la zona 1 de la isla 2.
  <!-- Ataque cuerpo a cuerpo. Aparece en todas las zonas de la isla 2. Primer cheto de la zona 1 -->
