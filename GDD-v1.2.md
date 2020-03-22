@@ -299,9 +299,7 @@ Esta isla era distinta a las demás. A diferencia de las anteriores, que a parte
 
 - <a name = "monkey"></a>**Mono Lanzacocos:** peculiar primate que utiliza los cocos como arma lanzándolos, con gran potencia, deja chichones y alguna que otra hemorragia. Se trata de un [enemigo común](#enem-comun) que se encuentra en la isla 1 a partir de la zona 2 y se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 1.
 
-- <a name = "pirate_enem"></a>**Pirata náufrago:** los piratas de Cleón que sobrevivieron están por estas islas viviendo como pueden; se hicieron compañeros de las demás criaturas a excepción del Kraken. Sin embargo, cuando detectan una amenaza no se lo piensan antes de atacar con su espada o disparar con su pistola. Se trata de un [enemigo común](#enem-comun).
-
-<!-- Ataque cuerpo a cuerpo y a distancia. Aparece a partir de la zona 3 y aparece en la isla 2 desde la zona 3.  -->
+- <a name = "pirate_enem"></a>**Pirata náufrago:** los piratas de Cleón que sobrevivieron están por estas islas viviendo como pueden; se hicieron compañeros de las demás criaturas a excepción del Kraken. Sin embargo, cuando detectan una amenaza no se lo piensan antes de atacar con su espada o disparar con su pistola. Se trata de un [enemigo común](#enem-comun) que aparece en la isla 1 a partir de la zona 2 y en la isla 2 a partir de la zona 3.
 
 - <a name = "boss1"></a>**Kraken:** ser de grandes dimensiones que habita el puerto de la isla, lo que hace que sea imposible atracar allí. Es muy hostil y lo arrasa todo a su paso, ninguna criatura se atreve a estar cerca de su territorio. Si alguien se acerca demasiado, el kraken atacará cuerpo a cuerpo con sus tentáculos, pero si se está lo suficientemente lejos arrojará tinta ralentizando el movimiento e infligiendo daño al impactar. El puerto, además, está constituido por diversos huecos por los que se mueve la criatura. Se trata del [enemigo final](#finalBoss) de la isla 1.
 Estos son los ataques y las habilidades del enemigo:
@@ -313,37 +311,26 @@ Estos son los ataques y las habilidades del enemigo:
       jugador, se desplazará al punto más cercano y si está cerca, se desplazará al punto más lejano, realizará _Splash_ y 
       se moverá nuevamente al punto más cercano.
 
-- <a name = "wolves"></a>**Lobos leprosos:** moribundos y hambrientos se lanzan al cuello de la presa para desgarrar la piel con sus afilados dientes. Se trata de un [enemigo común](#enem-comun). Se convierte en [enemigo poderoso](#enem_power) de la zona 1 de la isla 2.
- <!-- Ataque cuerpo a cuerpo. Aparece en todas las zonas de la isla 2. Primer cheto de la zona 1 -->
+- <a name = "wolves"></a>**Lobos leprosos:** moribundos y hambrientos se lanzan al cuello de la presa para desgarrar la piel con sus afilados dientes. Se trata de un [enemigo común](#enem-comun) que aparece en la isla 2 y se convierte en [enemigo poderoso](#enem_power) de la zona 1 de la isla 2.
 
-- <a name = "bones"></a>**Esqueletos:** son los restos de las personas que han muerto en la isla, que por alguna razón han vuelto a la vida, pero solo en forma de huesos. Los esqueletos utilizan una de sus propias costillas para atacar a distancia y con magia consiguen que el proyectil vuelva hacia ellos infligiendo daño en la ida y en la vuelta (solo una vez por recorrido de ida o vuelta). Se trata de un [enemigo común](#enem-comun). Se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 2.
+- <a name = "bones"></a>**Esqueletos:** son los restos de las personas que han muerto en la isla, que por alguna razón han vuelto a la vida, pero solo en forma de huesos. Los esqueletos utilizan una de sus costillas para atacar a distancia y con magia consiguen que el proyectil vuelva hacia ellos infligiendo daño en la ida y en la vuelta (solo una vez por recorrido de ida o vuelta). Se trata de un [enemigo común](#enem-comun) que aparece en la isla 2 y se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 2.
 
  <!-- Lanza una de sus costillas en forma de boomerang, infligiendo daño en la ida y en la vuelta. Aparece en la zona 1 de la isla 2. Cheto de la zona 2. -->
 
-- <a name = "pumpkin"></a>**Calabaza:** uno de los efectos de la magia es que pueden existir hechizos para que las bayas sean hostiles. La calabaza es un ser que ha sido afectado por uno de estos hechizos, por lo que atacará a distancia lanzando semillas de calabaza, que aunque parezcan pequeñas pueden crear agujeros en las piedras. Aunque si te acercas demasiado ella correrá hacia a ti y explotará causándote gran daño. Se trata de un [enemigo común](#enem-comun).
+- <a name = "pumpkin"></a>**Calabaza:** uno de los efectos de la magia es que pueden existir hechizos para que las bayas sean hostiles. La calabaza es un ser que ha sido afectado por uno de estos hechizos, por lo que atacará a distancia lanzando semillas de calabaza a los que entren en su radio de disparo, que aunque parezcan pequeñas pueden crear agujeros en las piedras y si te acercas demasiado correrá hacia el objetivo y explotará causando gran daño. Se trata de un [enemigo común](#enem-comun) que aparece a partir de la zona 2 de la isla 2 y se convierte en [enemigo poderoso](#enem_power) de la zona 3 de la isla 2.
 
- <!-- Ataca a distancia lanzando semillas de calabaza y ataque cuerpo a cuerpo explotando. Aparece en la zona 3. -->
-
-
-- <a name = "boss2"></a>**Magordito:** el famoso caza-recompensas y mago que persiguió a Cleón hasta ser afectado por su propio hechizo, yace ahora en la _Isla fantasmal_, pues su alma se ha ligado a ésta para así atormentar a aquellos aventureros que osen poner un pie en este territorio. Vive en el punto más alto de la isla, donde se encuentra un enorme cráter alrededor del cual realiza sus rituales satánicos. Hay 5 altares colocados alrededor del foso formando un pentágono regular, centrados en pequeñas zonas circulares a los cuales se puede teletransportar. Además es un nigromante que puede revivir a aquellos humanos que hayan muerto cerca de los altares en forma de esqueletos. También es capaz de invocar rayos que infligen daño dentro de un área.  Se trata del [enemigo final](#finalBoss) de la isla 2.
-
-**ATAQUES Y HABILIDADES:**
-    - **Viaje astral:** Magordito se teletransporta en el ritual más lejado al jugador. En el primer teletransporte invoca a 10 [esqueletos](#bones) para que ataquen al jugador; tras esto, los esqueletos que hayan muerto cerca de uno de los rituales podrán ser revividos en el siguiente teletransporte de Magordito.
+- <a name = "boss2"></a>**Magordito:** el famoso caza-recompensas y mago que persiguió a Cleón hasta ser afectado por su propio hechizo, yace ahora en la _Isla fantasmal_, pues su alma se ha ligado a ésta para así atormentar a aquellos aventureros que osen poner un pie en este territorio. Vive en el punto más alto de la isla, donde se encuentra un enorme cráter alrededor del cual realiza sus rituales satánicos. Hay 5 altares colocados alrededor del foso formando un pentágono regular, centrados en pequeñas zonas circulares a los cuales se puede teletransportar. Además es un nigromante que puede revivir a aquellos humanos que hayan muerto cerca de los altares en forma de esqueletos. También es capaz de invocar rayos que infligen daño dentro de un área.  Se trata del [enemigo final](#finalBoss) de la isla 2. Estos son los ataques y las habilidades del enemigo:
+    - **Viaje astral:** Magordito se teletransporta en el ritual más lejado al jugador. En el primer teletransporte invoca a 10 [esqueletos](#bones) para que ataquen al jugador en la zona teletransportada; tras esto, los esqueletos que hayan muerto dentro de una de las zonas circulares de los altares podrán ser revividos en el siguiente teletransporte de Magordito en la zona teletransportada.
     - **Kirin:** invocación de un meteorito de rayos que infligen daño al jugador si se encuentra dentro del área circundante.
 
-<!-- Ataque a distancia. Aparece en la habitación del boss, accesible desde la zona 3 de la isla 2. Esta habitación está dividida en 5 fragmentos iguales; cada fragmento tiene en su interior un altar, que ocupa una zona circular, que sirve para que se teletransporte. En el primer teletransporte se invocarán enemigos en el altar al que se haya movido; si un enemigo muere dentro de la zona circular de cualquiera de los altares, será revivido la próxima vez que se teletransporte, pero si un enemigo muere fuera de las zonas circulares, será permanente. -->
-
-- <a name = "boss3"></a>**Cleón:** infame pirata de las leyendas que, pese a todas las adversidades, ha conseguido vivir durante mucho mucho tiempo. Ahora es protector y dueño del archipiélago. Posee una gran destreza con las espadas. Ágil y rápido puede desplazarse en línea recta en un abrir y cerrar de ojos cortando todo a su paso, será mejor moverse. Ha aprendido algunos hechizos de invocación, pero solo de objetos, sin embargo, no necesita nada más, ya que tiene la capacidad de hacer aparecer barriles explosivos que estallan pasado un tiempo. Además, cuenta con una excelente defensa, es imposible asestarle golpes frontales. Se trata del [enemigo final](#finalBoss) de la isla 3.
-
-**ATAQUES Y HABILIDADES:**
-    - **Estocada:** golpea con la espada atacando directamente con su punta e infligiendo daño al impactar, momento en el cual será vulnerable y se le podrá atacar por la espalda.
+- <a name = "boss3"></a>**Cleón:** infame pirata de las leyendas que, pese a todas las adversidades, ha conseguido vivir durante mucho mucho tiempo. Ahora es protector y dueño del archipiélago. Posee una gran destreza con las espadas. Ágil y rápido puede desplazarse en línea recta en un abrir y cerrar de ojos cortando todo a su paso, será mejor moverse. Ha aprendido algunos hechizos de invocación, pero solo de objetos, sin embargo, no necesita nada más, ya que tiene la capacidad de hacer aparecer barriles explosivos que estallan pasado un tiempo. Además, cuenta con una excelente defensa, es imposible asestarle golpes frontales. Se trata del [enemigo final](#finalBoss) de la isla 3.Estos son los ataques y las habilidades del enemigo:
+     - **Bloqueo:** se defiende de manera frontal, por lo que es imposible infligirle daño si se la ataca por delante. La única forma de derrotarlo es atacándolo por la espalda.
+     - **Estocada:** golpea con la espada atacando directamente con su punta e infligiendo daño al impactar, momento en el cual será vulnerable y se le podrá atacar por la espalda.
     - **Barrido:** golpea con la espada en un área delante de él en forma de abanico, momento en el cual será vulnerable y se le podrá atacar por la espalda.
-    - **Combo:** realiza _Estocada_ seguida de _Barrido_, momento en el cual será vulnerable y se le podrá atacar por la espalda.
-    - **Bloqueo:** se defiende de manera frontal, por lo que es imposible infligirle daño si se la ataca por delante. La única forma de derrotarlo es atacándolo por la espalda.
+    - **Combo:** realiza _Estocada_ seguida de _Barrido_, momento en el cual será vulnerable y se le podrá atacar por la espalda. 
     - **Barril explosivo:** de forma aleatoria invoca un barril en su posición, el cual explotará al cabo de un tiempo infligiendo daño en área.
-    - **Carga de pirata:** se desplaza en línea recta hasta que se acabe el recorrido de la carga o se choque, infligiendo daño al jugador si le impacta. Tras el desplazamiento realizará _Estocada_ seguida de _Barrido_, momento en el cual será vulnerable y se le podrán asestar golpes por la espalda. Esta habilidad la realizará cuando el jugador se encuentre lejos del alcance del pirata.
+    - **Carga de pirata:** se desplaza en línea recta hasta que se acabe el recorrido de la carga o se choque, infligiendo daño al jugador si le impacta. Tras el desplazamiento realizará _Estocada_ y al acabar, _Barrido_, momento en el cual será vulnerable y se le podrán asestar golpes por la espalda. Esta habilidad la realizará cuando el jugador se encuentre lejos del alcance del pirata.
 
- <!-- Ataque cuerpo a cuerpo(puede ser una estocada o un barrido o los dos). Se desplaza con una velocidad infligiendo daño al impactar con el jugador en su recorrido, en el cual existe una probabilidad de que suelte un barril que explota con el tiempo, infligiendo daño dentro de un área. Solo se le ataca por la espalda. -->
 ### 4.4.- Tabla de características
 Se insertará una tabla con las características principales del personaje principal y de los enemigos.
 
@@ -357,29 +344,30 @@ Las zonas serán accesibles de forma lineal, es decir, no se puede acceder a la 
 
 Las islas estarán diseñadas con diversas temáticas:
 
-<a name = "carbie"></a>**Isla 1:** con ambientación caribeña y animales como enemigos a excepción de los piratas náufragos de Cleón. Con una paleta de colores vivos predominando el verde, amarillo y azul. 
+<a name = "carbie"></a>**Isla caribeña:** con ambientación caribeña y animales como enemigos a excepción de los piratas náufragos de Cleón. Con una paleta de colores vivos predominando el verde, amarillo y azul. 
 
-<a name = "fantasmal"></a>**Isla 2:** con ambientación fantasmal. Los enemigos son seres muertos. Con una paleta de colores oscuros y grises, predominando el morado y el negro.
+<a name = "fantasmal"></a>**Isla fantasmal:** con ambientación fantasmal. Los enemigos son seres muertos. Con una paleta de colores oscuros y grises, predominando el morado y el negro.
 
-**Isla 3:** ambientación volcánica con un único enemigo: el pirata Cleón. La paleta de colores será naranja y negro principalmente.
+**Isla volcánica:** ambientación volcánica con un único enemigo: el pirata Cleón. La paleta de colores será naranja y negro principalmente.
 
 5 enemigos comunes (los enemigos poderosos son versiones potenciadas de estos) + 3 bosses incluyendo el boss final.
 
-- **1ª isla (Temática del caribe):**    
+- **Isla caribeña:**    
     |Zona| Enemigos comunes| Enemigos poderosos| Enemigo final|
     |-|-|-|-|
     |1| [Cangrejo](#crab) + [Mono Lanzacocos](#monkey)| Cangrejo| x|
     |2| Los comunes anteriores + [Pirata Náufrago](#pirate_enem)| Mono Lanzacocos| x|
     |3| Los comunes anteriores| x| [Kraken](#boss1)|
-- **2ª isla (Temática fantasmal):**
+- **Isla fantasmal:**
     |Zona| Enemigos comunes| Enemigos poderosos| Enemigo final|
     |-|-|-|-|
-    |1| 2| 1| 0|
-    |2| 3| 1| 0|
-    |3| 4| 0| 1|
+    |1| [Lobo leproso](#wolves) + [Esqueleto](#bones)| Lobo leproso| x|
+    |2| Los comunes anteriores + [Calabaza](#pumpkin)| Esqueleto| x|
+    |3| Los comunes anteriores + [Pirata Náufrago](#pirate_enem)| Calabaza| x|
+    |4| Esqueleto| x| [Magordito](#boss2)
 
-- **3ª isla (Temática volcánica):** 
-    - Zona única con un enemigo final.
+- **Isla volcánica:** 
+    - Zona única en la que tendrá lugar el enfrentamiento con [Cleon](#boss3)
 
 #### <a name = "barco"></a>4.5.2.- Barco
 Es la instancia de reinicio donde el jugador revive cuando [pierde](#perder) y en la que el jugador podrá hacer uso del [alijo](#stash), acceder al [mapa](#mapa) mediante la interacción con el timón y guardar partida interactuando con la trampilla de la habitación. Además se podrán encontrar diversos [personajes](#personajes) en el barco (algunos desbloqueados con misiones secundarias), así como la [tienda](#shop). Cada vez que el jugador entre en el barco se restablecerá toda la [vida](#stats) y se restablecerán los enemigos [reiniciables](#respawn) y los cofres de la isla.
