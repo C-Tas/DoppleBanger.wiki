@@ -304,6 +304,7 @@ Esta isla era distinta a las demás. A diferencia de las anteriores, que a parte
 <!-- Ataque cuerpo a cuerpo y a distancia. Aparece a partir de la zona 3 y aparece en la isla 2 desde la zona 3.  -->
 
 - <a name = "boss1"></a>**Kraken:** ser de grandes dimensiones que habita el puerto de la isla, lo que hace que sea imposible atracar allí. Es muy hostil y lo arrasa todo a su paso, ninguna criatura se atreve a estar cerca de su territorio. Si alguien se acerca demasiado, el kraken atacará cuerpo a cuerpo con sus tentáculos, pero si se está lo suficientemente lejos arrojará tinta ralentizando el movimiento e infligiendo daño al impactar. El puerto, además, está constituido por diversos huecos por los que se mueve la criatura. Se trata del [enemigo final](#finalBoss) de la isla 1.
+
 **ATAQUE Y HABILIDADES:**
     - **Azote:** ataca cuerpo a cuerpo con los tentáculos.
     - **Barrido:** ataca cuerpo a cuerpo con los tentáculos infligiendo daño en un área determinada.
