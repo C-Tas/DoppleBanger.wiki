@@ -350,7 +350,7 @@ Las islas estarán diseñadas con diversas temáticas:
 
 **Isla volcánica:** ambientación volcánica con un único enemigo: el pirata Cleón. La paleta de colores será naranja y negro principalmente.
 
-5 enemigos comunes (los enemigos poderosos son versiones potenciadas de estos) + 3 bosses incluyendo el boss final.
+Tabla de aparición de los enemigos:
 
 - **Isla caribeña:**    
     |Zona| Enemigos comunes| Enemigos poderosos| Enemigo final|
