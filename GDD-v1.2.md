@@ -297,7 +297,7 @@ Esta isla era distinta a las demás. A diferencia de las anteriores, que a parte
 
 - <a name = "crab"></a>**Cangrejo:** animal caribeño salvaje y hostil que ataca cuerpo a cuerpo con sus pinzas para proteger su territorio. Se trata de un [enemigo común](#enem-comun) que se encuentra en la isla 1 y se convierte en [enemigo poderoso](#enem_power) de la zona 1 de la isla 1. Realiza movimientos en triángulo, de manera que si el jugador choca con él pierde vida.
 
-- <a name = "monkey"></a>**Mono Lanzacocos:** peculiar primate que utiliza los cocos como arma lanzándolos, con gran potencia, deja chichones y alguna que otra hemorragia. Se trata de un [enemigo común](#enem-comun) que se encuentra en la isla 1 a partir de la zona 2 y se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 1.
+- <a name = "monkey"></a>**MonkeyCocó:** peculiar primate que utiliza los cocos como arma lanzándolos, con gran potencia, deja chichones y alguna que otra hemorragia. Se trata de un [enemigo común](#enem-comun) que se encuentra en la isla 1 a partir de la zona 2 y se convierte en [enemigo poderoso](#enem_power) de la zona 2 de la isla 1.
 
 - <a name = "pirate_enem"></a>**Pirata náufrago:** pirata de Cleón que sobrevivió y está por estas islas viviendo como puede; se hizo compañero de las demás criaturas a excepción del Kraken. Sin embargo, cuando detecta una amenaza no se lo piensa antes de atacar con su espada o disparar con su pistola. Se trata de un [enemigo común](#enem-comun) que aparece en la isla 1 a partir de la zona 2 y en la isla 2 a partir de la zona 3.
 
