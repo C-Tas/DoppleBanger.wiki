@@ -230,7 +230,7 @@ Lleva una lista de los objetos que haya conseguido el jugador y el equipamiento 
 Se podrán mover objetos del inventario al alijo y viceversa cuando se esté en el barco.
 
 #### <a name = "chest"></a>2.2.7.- Cofres
-A lo largo del juego se podrán encontrar baúles que contengan [objetos](#items) útiles para el jugador. Los baúles se generan en posiciones aleatorias de la zona cuando se haya acabado con todos los enemigos. Los objetos también serán aleatorios acordes al nivel de la [isla](#isla) y de la zona.
+A lo largo del juego se podrán encontrar baúles que contengan [objetos](#items) útiles para el jugador, además de oro. Los baúles se generan en posiciones aleatorias de la zona cuando se haya acabado con todos los enemigos. Los objetos también serán aleatorios acordes al nivel de la [isla](#isla) y de la zona.
 
 #### <a name = "map_tata"></a>2.2.8.- Mapatata
 Mapamundi accesible solo desde el barco. En un principio estará incompleto y cada isla terminada desbloquea un cacho nuevo del mapa, siendo un total de 3 trozos. El último trozo del mapa muestra una isla desconocida en la que se encuentra el tesoro final.
