@@ -534,3 +534,15 @@ Ver [Tabla de objetos](#items) para más información.
 [Generador de _spritesheets_](https://codeshack.io/images-sprite-sheet-generator/)
 
 [FreeSound.org](https://freesound.org/)
+
+[Librería SDL](https://www.libsdl.org/)
+
+[Librería SDL2_gfx_](https://www.ferzkopp.net/wordpress/2016/01/02/sdl_gfx-sdl2_gfx/)
+
+[Librería de colisiones](https://arjierdagames.com/blog/cplusplus/c-libreria-basica-de-deteccion-de-colision-en-2d/)
+
+[Librería de JSON](https://github.com/amir-s/jute)
+
+[Librería de Tiles](https://github.com/fallahn/tmxlite)
+
+[Librería para Pathfinding](https://github.com/daancode/a-star)
