@@ -548,3 +548,5 @@ Ver [Tabla de objetos](#items) para más información.
 [Generador de Tiles](https://www.mapeditor.org/)
 
 [Librería para Pathfinding](https://github.com/daancode/a-star)
+
+Editor de vídeo - OpenShot
