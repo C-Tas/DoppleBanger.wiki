@@ -530,3 +530,5 @@ Ver [Tabla de objetos](#items) para más información.
     League of legends
     Path of Exile
     The Witcher 3
+## 6.Recursos
+[Generador de _spritesheets_](https://codeshack.io/images-sprite-sheet-generator/)
