@@ -532,3 +532,4 @@ Ver [Tabla de objetos](#items) para más información.
     The Witcher 3
 ## 6.Recursos
 [Generador de _spritesheets_](https://codeshack.io/images-sprite-sheet-generator/)
+[FreeSound.org](https://freesound.org/)
