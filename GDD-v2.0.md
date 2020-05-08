@@ -545,4 +545,6 @@ Ver [Tabla de objetos](#items) para más información.
 
 [Librería de Tiles](https://github.com/fallahn/tmxlite)
 
+[Generador de Tiles](https://www.mapeditor.org/)
+
 [Librería para Pathfinding](https://github.com/daancode/a-star)
