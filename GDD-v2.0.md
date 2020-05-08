@@ -550,3 +550,5 @@ Ver [Tabla de objetos](#items) para más información.
 [Librería para Pathfinding](https://github.com/daancode/a-star)
 
 Editor de vídeo - OpenShot
+
+Editor de imágenes - PSC6
