@@ -162,9 +162,9 @@ Se usan desde el menú de habilidades.
     
 Las características varían en función de los [objetos](#items) encontrados a lo largo del juego, partiendo de una base (sin objetos equipados). Algunas pueden aumentar con las ramas de habilidades.
 
-- **Vida:** representa los puntos de vida del jugador. Se pierde vida cuando se reciben ataques de los enemigos y se recupera usando [pociones de vida](#poc_vida) o al entrar en el [barco](#barco). La vida máxima puede variar con [pechera](#pechera).
+- **Vida:** representa los puntos de vida del jugador. Se pierde vida cuando se reciben ataques de los enemigos y se recupera usando [pociones de vida](#poc_vida) o al entrar en el [barco](#barco). La vida máxima puede variar con [pechera](#pechera) y aumentar de forma permanente con la misión [**Gallega en problemas**](#quest_coc).
 
-- **Maná:** representa la cantidad de maná del jugador. Se gasta al usar [habilidades](#skills) y se recupera en función del tiempo y con [pociones de maná](#poc_mana).
+- **Maná:** representa la cantidad de maná del jugador. Se gasta al usar [habilidades](#skills) y se recupera en función del tiempo y con [pociones de maná](#poc_mana). Puede aumentar de forma permanente con la misión [**Papeles Siniestros**](#quest_morty).
 
 - **Regeneración de maná:** es la cantidad de maná que recupera el jugador en función del tiempo. Se recupera un porcentaje cada segundo.
 
@@ -180,7 +180,7 @@ Las características varían en función de los [objetos](#items) encontrados a 
 
 - **Rango a distancia:** tiempo de vida de los proyectiles disparados. Varía en función del [arma a distancia](#arma_dist).
 
-- **Velocidad de movimiento:** representa la velocidad a la que el jugador se podrá mover durante el juego. Puede variar con [calzado](#calzado) y con [pociones de velocidad](#poc_vel).
+- **Velocidad de movimiento:** representa la velocidad a la que el jugador se podrá mover durante el juego. Puede variar con [calzado](#calzado) y con [pociones de velocidad](#poc_vel) y aumentar de forma permanente con la misión [**Arlong Park**](#quest_nami).
 
 - **Velocidad melee:** es la velocidad de ataque cuerpo a cuerpo.
 
@@ -292,17 +292,20 @@ Esta isla era distinta a las demás. A diferencia de las anteriores, que a parte
 ### <a name = "personajes"></a>4.2.- Personajes
 - <a name = "player"></a>**Chrissy (jugador):** es el personaje principal de la historia. Una chica joven, fuerte y con hambre de comerse el mundo y conquistar y saquear todo lo que pueda. Quiere vivir grandes aventuras junto a su tripulación, su gente de confianza que la admiran por su valentía, ambición y poder.
 
+#### 4.2.1.- NPC
+Todos los _NPC_ tienen algo que decir, por lo que al colisionar con ellos se habilitarán bocadillos donde aparecerán frases únicas para cada uno. Algunos cuentan con misiones especiales que compensarán al jugador tras completarlas.
+
 - <a name = "viejo"></a>**Venancio:** es el que te vendió el barco y te hizo buen precio si a cambio le dejabas ver mundo en él. Cada vez que descubres una isla te habla sobre la historia de la misma y sobre algún ítem raro en cada una de ellas. Aparece desde el inicio del juego y es el guía del [tutorial](#tuto).
 
 - <a name = "lizardMan"></a>**Mercader:** En la ciudad el negocio no le fue bien dado el cuestionable origen de sus productos, así que pensó que piratas podrían apreciar más sus buenos precios. Se encarga de la [tienda](#shop). Aparece desde el inicio del juego. 
 
 - <a name = "cocinero"></a>**La cocinera:** aparece en la primera isla al principio del nivel. Trabajaba de chef en un crucero de lujo hasta que la ascendieron a “cocinera prescindible ejecutiva” y la dejaron en la isla. Al completar [_Gallega en problemas_](#quest_coc) se une a la tripulación.
 
-<!-- - **El loro:** Se encuentra en algún lugar de la [isla caribeña](#caribe) (¿segunda isla?). Es un loro y quiere un pirata. Su misión va de traerle yo qué sé cualquier tontería depende de los enemigos que haya. -->
+- **El loro:** Se encuentra en la zona 2 de la [isla caribeña](#caribe) y, automáticamente, tras entrar en este zona se empezará a salir en el barco. Es un loro y quiere un pirata que no dejará al jugador insatisfecho.
 
 - <a name = "ghost"></a>**Morty, el fantasma:** Aparece en la [isla fantasmal](#fantasmal) Es un tío tan chill que casi no lo maldicen pero pensaron que maldecir a todos menos uno estaba feo. Murió siendo un pirata pero solo porque sus padres lo presionaron para serlo. Promete recompensas a cambio de hacerle un favor, completando [_Papeles siniestros_](#quest_morty), además de unirse a la tripulación.
 
-- **La cartógrafa:** Aparece en la isla volcánica. Se encuentra antes de la zona del enemigo final, tumbada en el suelo, herida. Vino al archipiélago con la intención de encontrar la isla donde se encontraba la base del infame capitán pirata Cleón, para así añadir esa isla y las cercanas que no constaran en el mapa para ganar una pequeña fortuna. Fue dibujando cada isla en su libreta pero cuando llegó a está algo la atacó que la dejó hecha un cristo.
+- <a name = "nami"></a>**La cartógrafa:** Aparece en la isla fantasmal. Se encuentra antes de la zona del enemigo final, tumbada en el suelo, herida. Vino al archipiélago con la intención de encontrar la isla donde se encontraba la base del infame capitán pirata Cleón, para así dibujar un mapa con el que ganaría una pequeña fortuna. Fue dibujando cada isla en su libreta pero cuando llegó a ésta algo la atacó que la dejó hecha un cristo.
 
 <!-- - **La pirata:** Da igual en qué isla aparezca, supongo que la cuarta. Era una pirata intrépida dispuesta a saquear la isla pero le metieron un flechazo en la rodilla y ahora necesita quedarse en un lugar seguro hasta que se recupere. Su misión va de mates a todos los arqueros para que pueda vengarse. -->
 
@@ -421,7 +424,7 @@ Las zonas serán accesibles de forma lineal, es decir, no se puede acceder a la 
 
 Las islas estarán diseñadas con diversas temáticas:
 
-<a name = "carbie"></a>**Isla caribeña:** con ambientación caribeña y animales como enemigos a excepción de los piratas náufragos de Cleón. Con una paleta de colores vivos predominando el verde, amarillo y azul. 
+<a name = "caribe"></a>**Isla caribeña:** con ambientación caribeña y animales como enemigos a excepción de los piratas náufragos de Cleón. Con una paleta de colores vivos predominando el verde, amarillo y azul. 
 
 <a name = "fantasmal"></a>**Isla fantasmal:** con ambientación fantasmal. Los enemigos son seres muertos. Con una paleta de colores oscuros y grises, predominando el morado y el negro.
 
@@ -463,14 +466,14 @@ A continuación se muestra una tabla de los objetos con la siguiente informació
 
 |Nombres|Consumible|Cómo conseguir|Stats|
 |-|-|-|-|
-|[Pechera](#pechera)| No| Tienda| defensa, vida|
-|[Calzado](#calzado)| No| Tienda| defensa, velocidad de movimiento|
-|[Guantes](#guantes)| No| Tienda| defensa, critico|
-|[Espada](#espada)| No| Tienda| Daño físico, crítico|
-|[Sable](#sable)| No| Tienda| Daño físico, crítico|
-|[Pistola](#pistola)| No| Tienda|Daño físico|
-|[Trabuco](#trabuco)| No| Tienda|Daño físico|
-|[Pociones de vida](#poc_vida)| Sí| Cofres y Tienda| vida|
+|[Pechera](#pechera)| No| Cofres, Tienda y misiones| defensa, vida|
+|[Calzado](#calzado)| No| Cofres y Tienda| defensa, velocidad de movimiento|
+|[Guantes](#guantes)| No| Cofres y Tienda| defensa, critico|
+|[Espada](#espada)| No| Cofres y Tienda| Daño físico, crítico|
+|[Sable](#sable)| No| Cofres y Tienda| Daño físico, crítico|
+|[Pistola](#pistola)| No| Cofres y Tienda|Daño físico|
+|[Trabuco](#trabuco)| No| Cofres, Tienda y misiones|Daño físico|
+|[Pociones de vida](#poc_vida)| Sí| Cofres, Tienda y misiones| vida|
 |[Pociones de maná](#poc_mana)| Sí| Cofres y Tienda| maná|
 |[Pociones de velocidad](#poc_vel)| Sí| Cofres y Tienda| velocidad de movimiento|
 |[Pociones de daño](#poc_dmg)| Sí|Cofres y Tienda| daño físico|
@@ -519,10 +522,44 @@ Todas las pociones aplican efectos temporales.
 Ver [Tabla de objetos](#items) para más información.
 
 ### 4.7.- Misiones
-- <a name = "quest_coc"></a>**Gallega en problemas:** es la misión que desbloquea a la [cocinera](#cocinero). El cocinero le pedirá al jugador que consiga los ingredientes para hacerle un cocidito gallego. Para ello, el jugador deberá matar un número determinado de cangrejos. Tras ello, la cocinera se unirá a la tripulación, además de conseguir [puntos de hazaña](#puntos_h) y oro.
+- <a name = "quest_coc"></a>**Gallega en problemas:** es la misión que desbloquea a la [cocinera](#cocinero). La cocinera le pedirá al jugador que consiga los ingredientes para hacerle un cocidito gallego. Tras esto, la cocinera se unirá a la tripulación y posteriormente aparecerá en el barco.
+    - Recompensas
 
-- <a name = "quest_morty"></a>**Papeles siniestros:** es la misión relacionada con [Morty, el fantasma](#ghost). El expirata Morty tiene miedo de las demás criaturas de la isla, a pesar de ser un fantasma, por lo que le pide al jugador que despeje la zona 2 de la [isla fantasmal](#fantasmal) llena de enemigos para poder atravesarla y así conseguir su tan ansiado papel de liar, no aguanta el mono. Tras completarla, el jugador recibirá [puntos de hazaña](#puntos_h) y oro.
+        |Tipo| Cantidad|
+        |-|-|
+        |Puntos de hazaña| 50|
+        |Oro| 100|
+        |Aumento de [vida](#stats)| 200|
+        |Poción de vida| 4 pociones|
+
+- <a name = "quest_morty"></a>**Papeles siniestros:** es la misión relacionada con [Morty, el fantasma](#ghost). El expirata Morty tiene miedo de las demás criaturas de la isla, a pesar de ser un fantasma, por lo que le pide al jugador que despeje la zona 2 de la [isla fantasmal](#fantasmal) llena de enemigos para poder atravesarla y así conseguir su tan ansiado papel de liar, no aguanta el mono.
    
+    - Recompensas
+
+        |Tipo| Cantidad|
+        |-|-|
+        |Puntos de hazaña| 50|
+        |Oro| 200|
+        |Aumento de [maná](#stats)| 500|
+        |Pechera| 1|
+
+- <a name = quest_nami></a>**Arlong Park:** es la misión relacionada con la [cartógrafa](#nami). Una joven y bella muchacha que se perdió andando por una isla llena de lobos y fantasmas ahora se encuentra herida y desamparada. No obstante, se las arregló para ocultarse de los peligros esperando a alguien que la rescate. Para completar la misión, hay que matar una cantidad considerable de lobos para así asegurar un camino para la muchacha.
+
+    - Recompensas
+
+        |Tipo| Cantidad|
+        |-|-|
+        |Puntos de hazaña| 50|
+        |Oro| 300|
+        |Aumento de [velocidad de movimiento](#stats)| 50|
+        |Trabuco| 1|
+
+ <!--  Todas te dan puntos de hazaña y oro
+- Cocinera te sube vida máxima. Te da pociones de vida (matar cangrejos) Isla Caribeña
+- Morty te sube e maná máximo.  Te da una pechera (matar esqueletos) Isla fantasmal
+- Cartógrafa te sube velocidad de movimiento. Te da trabuco (matar piratas) Isla fantasmal
+- Loro sin misión. Aparece después de la isla 1. Al entrar en la zona 2 aparece volando y después cuando se vuelva al barco, se desbloquea -->
+
 ## 5.Referencias
 
     Diablo Saga
@@ -530,7 +567,7 @@ Ver [Tabla de objetos](#items) para más información.
     League of legends
     Path of Exile
     The Witcher 3
-## 6.Recursos
+## 6.Recursos de terceros
 [Generador de _spritesheets_](https://codeshack.io/images-sprite-sheet-generator/)
 
 [FreeSound.org](https://freesound.org/)
