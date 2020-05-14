@@ -437,7 +437,9 @@ Tabla de aparición de los enemigos:
     |-|-|-|-|
     |1| [Cangrejo](#crab) + [MonkeyCocó](#monkey)| Cangrejo| x|
     |2| Cangrejo + MonkeyCocó + [Pirata Náufrago](#pirate_enem)| MonkeyCocó| x|
-    |3| Cangrejo + MonkeyCocó + Pirata Náufrago| x| [Kraken](#boss1)|
+    |3| Cangrejo + MonkeyCocó + Pirata Náufrago| x| x|
+    |4| x| x| [Kraken](#boss1)|
+
 - **Isla fantasmal:**
     |Zona| Enemigos comunes| Enemigos poderosos| Enemigo final|
     |-|-|-|-|
