@@ -15,5 +15,5 @@ Producido usando C++ y bibliotecas del mismo como SDL. Narrativa original del eq
 propios o adquirido de lugares libres de derechos de copyright (artistas ajenos acreditados).
 
 - Herramienta de gestión de proyectos: [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2431715)
-
+- Páginwa Web oficial: [DoppleBanger](https://dopplebangerwebucm.wordpress.com/)
 - Documento de diseño: [GDD](https://github.com/C-Tas/DoppleBanger/wiki/GDD)
